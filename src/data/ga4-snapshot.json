@@ -1,22 +1,22 @@
 {
-  "lastUpdated": "2026-12-22T17:46:02.936Z",
+  "lastUpdated": "2026-12-23T17:39:44.736Z",
   "property": "548354885",
-  "window": "2026-11-25 to 2026-12-22",
-  "comparisonWindow": "2026-10-28 to 2026-11-24",
+  "window": "2026-11-26 to 2026-12-23",
+  "comparisonWindow": "2026-10-29 to 2026-11-25",
   "current": {
-    "users": 169,
-    "sessions": 186,
-    "pageViews": 234,
-    "organicSessions": 84,
+    "users": 175,
+    "sessions": 191,
+    "pageViews": 242,
+    "organicSessions": 82,
     "formLeads": 0,
     "phoneClicks": 0,
     "emailClicks": 1
   },
   "previous": {
-    "users": 180,
-    "sessions": 209,
-    "pageViews": 252,
-    "organicSessions": 94,
+    "users": 174,
+    "sessions": 204,
+    "pageViews": 244,
+    "organicSessions": 95,
     "formLeads": 0,
     "phoneClicks": 0,
     "emailClicks": 0

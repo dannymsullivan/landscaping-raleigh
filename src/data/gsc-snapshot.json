@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-31T18:18:40.317Z",
+  "lastUpdated": "2027-01-01T18:38:36.903Z",
   "property": "https://www.landscapingraleigh.com/",
-  "window": "2026-12-01 to 2026-12-28",
-  "comparisonWindow": "2026-11-03 to 2026-11-30",
+  "window": "2026-12-02 to 2026-12-29",
+  "comparisonWindow": "2026-11-04 to 2026-12-01",
   "rows": [
     {
       "keyword": "landscape architect near me",
@@ -16,11 +16,11 @@
     {
       "keyword": "landscape raleigh",
       "clicks": 1,
-      "impressions": 24,
-      "ctr": 0.041666666666666664,
-      "position": 18,
-      "previousPosition": 11,
-      "positionChange": -7
+      "impressions": 23,
+      "ctr": 0.043478260869565216,
+      "position": 17.956521739130434,
+      "previousPosition": 13,
+      "positionChange": -4.956521739130434
     },
     {
       "keyword": "native sun",
@@ -34,11 +34,11 @@
     {
       "keyword": "rain garden plants nc",
       "clicks": 1,
-      "impressions": 6,
-      "ctr": 0.16666666666666666,
-      "position": 6,
-      "previousPosition": 10.1,
-      "positionChange": 4.1
+      "impressions": 8,
+      "ctr": 0.125,
+      "position": 7.75,
+      "previousPosition": 10.666666666666666,
+      "positionChange": 2.916666666666666
     },
     {
       "keyword": "27606",
@@ -70,6 +70,15 @@
     {
       "keyword": "8a growing zone",
       "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 9.5,
+      "previousPosition": null,
+      "positionChange": null
+    },
+    {
+      "keyword": "8a hardiness zone",
+      "clicks": 0,
       "impressions": 1,
       "ctr": 0,
       "position": 9,
@@ -97,16 +106,16 @@
     {
       "keyword": "art and landscape design",
       "clicks": 0,
-      "impressions": 27,
+      "impressions": 28,
       "ctr": 0,
-      "position": 23.25925925925926,
+      "position": 22.928571428571427,
       "previousPosition": 89,
-      "positionChange": 65.74074074074073
+      "positionChange": 66.07142857142857
     },
     {
       "keyword": "art garden design",
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 3,
       "ctr": 0,
       "position": 13,
       "previousPosition": null,
@@ -185,6 +194,15 @@
       "positionChange": null
     },
     {
+      "keyword": "artscaping",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 29.5,
+      "previousPosition": null,
+      "positionChange": null
+    },
+    {
       "keyword": "artworks landscaping",
       "clicks": 0,
       "impressions": 4,
@@ -196,11 +214,11 @@
     {
       "keyword": "artworks landscaping cary nc",
       "clicks": 0,
-      "impressions": 24,
+      "impressions": 23,
       "ctr": 0,
-      "position": 32,
-      "previousPosition": 14.947368421052632,
-      "positionChange": -17.05263157894737
+      "position": 32.78260869565217,
+      "previousPosition": 14.9,
+      "positionChange": -17.882608695652173
     },
     {
       "keyword": "average price for sod installation",
@@ -232,18 +250,9 @@
     {
       "keyword": "backyard design near me",
       "clicks": 0,
-      "impressions": 31,
+      "impressions": 33,
       "ctr": 0,
-      "position": 13,
-      "previousPosition": null,
-      "positionChange": null
-    },
-    {
-      "keyword": "backyard landscape design raleigh",
-      "clicks": 0,
-      "impressions": 4,
-      "ctr": 0,
-      "position": 32,
+      "position": 13.030303030303031,
       "previousPosition": null,
       "positionChange": null
     },
@@ -277,9 +286,9 @@
     {
       "keyword": "best plants for rockwall clay soil",
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 5,
       "ctr": 0,
-      "position": 16.5,
+      "position": 15.8,
       "previousPosition": null,
       "positionChange": null
     },
@@ -289,6 +298,15 @@
       "impressions": 1,
       "ctr": 0,
       "position": 44,
+      "previousPosition": null,
+      "positionChange": null
+    },
+    {
+      "keyword": "best time of year to plant shrubs",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 68,
       "previousPosition": null,
       "positionChange": null
     },
@@ -307,8 +325,8 @@
       "impressions": 1,
       "ctr": 0,
       "position": 37,
-      "previousPosition": 60.4,
-      "positionChange": 23.4
+      "previousPosition": 62.5,
+      "positionChange": 25.5
     },
     {
       "keyword": "best time to plant a garden in north carolina",
@@ -316,8 +334,8 @@
       "impressions": 1,
       "ctr": 0,
       "position": 29,
-      "previousPosition": 56.666666666666664,
-      "positionChange": 27.666666666666664
+      "previousPosition": 57.2,
+      "positionChange": 28.200000000000003
     },
     {
       "keyword": "best time to plant a tree",
@@ -331,38 +349,47 @@
     {
       "keyword": "best time to plant bushes in nc",
       "clicks": 0,
-      "impressions": 32,
+      "impressions": 31,
       "ctr": 0,
-      "position": 51.78125,
-      "previousPosition": 27.4,
-      "positionChange": -24.38125
+      "position": 52.483870967741936,
+      "previousPosition": 27.666666666666668,
+      "positionChange": -24.817204301075268
+    },
+    {
+      "keyword": "best time to plant evergreen shrubs",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 34,
+      "previousPosition": null,
+      "positionChange": null
     },
     {
       "keyword": "best time to plant flowers in nc",
       "clicks": 0,
-      "impressions": 14,
+      "impressions": 13,
       "ctr": 0,
-      "position": 48.57142857142857,
-      "previousPosition": 57.523809523809526,
-      "positionChange": 8.952380952380956
+      "position": 48.84615384615385,
+      "previousPosition": 56.57142857142857,
+      "positionChange": 7.725274725274723
     },
     {
       "keyword": "best time to plant flowers in north carolina",
       "clicks": 0,
-      "impressions": 10,
+      "impressions": 9,
       "ctr": 0,
-      "position": 43.5,
-      "previousPosition": 56.44444444444444,
-      "positionChange": 12.944444444444443
+      "position": 43.44444444444444,
+      "previousPosition": 55.94444444444444,
+      "positionChange": 12.5
     },
     {
       "keyword": "best time to plant fruit trees in nc",
       "clicks": 0,
-      "impressions": 20,
+      "impressions": 19,
       "ctr": 0,
-      "position": 41.15,
-      "previousPosition": 42.1,
-      "positionChange": 0.9500000000000028
+      "position": 41,
+      "previousPosition": 42.2,
+      "positionChange": 1.2000000000000028
     },
     {
       "keyword": "best time to plant new bushes",
@@ -385,20 +412,29 @@
     {
       "keyword": "best time to plant shrubs in nc",
       "clicks": 0,
-      "impressions": 37,
+      "impressions": 35,
       "ctr": 0,
-      "position": 37.86486486486486,
-      "previousPosition": 33.42857142857143,
-      "positionChange": -4.4362934362934325
+      "position": 36.97142857142857,
+      "previousPosition": 35.17391304347826,
+      "positionChange": -1.7975155279503099
     },
     {
       "keyword": "best time to plant shrubs in north carolina",
       "clicks": 0,
-      "impressions": 28,
+      "impressions": 27,
       "ctr": 0,
-      "position": 40.392857142857146,
-      "previousPosition": 31.227272727272727,
-      "positionChange": -9.16558441558442
+      "position": 41,
+      "previousPosition": 30.91304347826087,
+      "positionChange": -10.086956521739129
+    },
+    {
+      "keyword": "best time to plant shrubs in northeast",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 40,
+      "previousPosition": null,
+      "positionChange": null
     },
     {
       "keyword": "best time to plant trees and shrubs",
@@ -412,29 +448,29 @@
     {
       "keyword": "best time to plant trees in nc",
       "clicks": 0,
-      "impressions": 43,
+      "impressions": 44,
       "ctr": 0,
-      "position": 20.6046511627907,
-      "previousPosition": 21.714285714285715,
-      "positionChange": 1.1096345514950166
+      "position": 20.022727272727273,
+      "previousPosition": 21.904761904761905,
+      "positionChange": 1.8820346320346317
     },
     {
       "keyword": "best time to plant trees in north carolina",
       "clicks": 0,
-      "impressions": 23,
+      "impressions": 24,
       "ctr": 0,
-      "position": 21.782608695652176,
-      "previousPosition": 22.133333333333333,
-      "positionChange": 0.35072463768115725
+      "position": 20.791666666666668,
+      "previousPosition": 22.5,
+      "positionChange": 1.7083333333333321
     },
     {
       "keyword": "best time to trim bushes in nc",
       "clicks": 0,
-      "impressions": 10,
+      "impressions": 9,
       "ctr": 0,
-      "position": 9.1,
-      "previousPosition": 10.25,
-      "positionChange": 1.1500000000000004
+      "position": 9,
+      "previousPosition": 10.23076923076923,
+      "positionChange": 1.23076923076923
     },
     {
       "keyword": "best time to trim evergreen hedges",
@@ -520,11 +556,11 @@
     {
       "keyword": "comprehensive landscape lighting solutions in raleigh, nc",
       "clicks": 0,
-      "impressions": 43,
+      "impressions": 45,
       "ctr": 0,
-      "position": 24.232558139534884,
-      "previousPosition": 25.583333333333332,
-      "positionChange": 1.350775193798448
+      "position": 24.066666666666666,
+      "previousPosition": 25.307692307692307,
+      "positionChange": 1.2410256410256402
     },
     {
       "keyword": "cost estimate?",
@@ -538,9 +574,9 @@
     {
       "keyword": "cost for new sod",
       "clicks": 0,
-      "impressions": 5,
+      "impressions": 7,
       "ctr": 0,
-      "position": 20.8,
+      "position": 17.428571428571427,
       "previousPosition": null,
       "positionChange": null
     },
@@ -554,7 +590,25 @@
       "positionChange": null
     },
     {
+      "keyword": "cost of putting in sod",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 6,
+      "previousPosition": null,
+      "positionChange": null
+    },
+    {
       "keyword": "cost of sod",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 1,
+      "previousPosition": null,
+      "positionChange": null
+    },
+    {
+      "keyword": "cost of sod per square foot",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
@@ -565,20 +619,29 @@
     {
       "keyword": "cost of sod raleigh nc",
       "clicks": 0,
-      "impressions": 20,
+      "impressions": 19,
       "ctr": 0,
-      "position": 6.7,
-      "previousPosition": 6.473684210526316,
-      "positionChange": -0.22631578947368425
+      "position": 6.578947368421052,
+      "previousPosition": 6.6,
+      "positionChange": 0.021052631578947434
     },
     {
       "keyword": "cost of zoysia sod raleigh nc",
       "clicks": 0,
-      "impressions": 17,
+      "impressions": 16,
       "ctr": 0,
-      "position": 12.176470588235293,
-      "previousPosition": 11.538461538461538,
-      "positionChange": -0.6380090497737552
+      "position": 12.125,
+      "previousPosition": 11.642857142857142,
+      "positionChange": -0.48214285714285765
+    },
+    {
+      "keyword": "cost to resod lawn",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 1,
+      "previousPosition": null,
+      "positionChange": null
     },
     {
       "keyword": "curb appeal tips raleigh nc",
@@ -622,33 +685,33 @@
       "impressions": 2,
       "ctr": 0,
       "position": 20.5,
-      "previousPosition": 33.5,
-      "positionChange": 13
+      "previousPosition": 38,
+      "positionChange": 17.5
     },
     {
       "keyword": "custom patio installation jc raulston arboretum",
       "clicks": 0,
-      "impressions": 28,
+      "impressions": 33,
       "ctr": 0,
-      "position": 47.857142857142854,
+      "position": 45.63636363636363,
       "previousPosition": null,
       "positionChange": null
     },
     {
       "keyword": "custom patio installation north carolina museum of natural sciences",
       "clicks": 0,
-      "impressions": 13,
+      "impressions": 12,
       "ctr": 0,
-      "position": 75.76923076923077,
-      "previousPosition": 87.8,
-      "positionChange": 12.030769230769224
+      "position": 78.16666666666667,
+      "previousPosition": 81,
+      "positionChange": 2.8333333333333286
     },
     {
       "keyword": "custom paver installation jc raulston arboretum",
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 4,
       "ctr": 0,
-      "position": 39,
+      "position": 43.25,
       "previousPosition": null,
       "positionChange": null
     },
@@ -664,18 +727,18 @@
     {
       "keyword": "custom paver patio contractor jc raulston arboretum",
       "clicks": 0,
-      "impressions": 6,
+      "impressions": 7,
       "ctr": 0,
-      "position": 57.833333333333336,
+      "position": 55.714285714285715,
       "previousPosition": null,
       "positionChange": null
     },
     {
       "keyword": "custom paver patio contractor mordecai historic park",
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 4,
       "ctr": 0,
-      "position": 57,
+      "position": 56,
       "previousPosition": null,
       "positionChange": null
     },
@@ -709,18 +772,18 @@
     {
       "keyword": "custom paver patio services north carolina museum of natural sciences",
       "clicks": 0,
-      "impressions": 15,
+      "impressions": 14,
       "ctr": 0,
-      "position": 44.2,
-      "previousPosition": 46,
-      "positionChange": 1.7999999999999972
+      "position": 43.857142857142854,
+      "previousPosition": 46.214285714285715,
+      "positionChange": 2.357142857142861
     },
     {
       "keyword": "custom paver patio services whole brain escape",
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 5,
       "ctr": 0,
-      "position": 52.25,
+      "position": 43.6,
       "previousPosition": null,
       "positionChange": null
     },
@@ -736,9 +799,9 @@
     {
       "keyword": "do sod installers in raleigh nc guarantee the new lawn will take? what kind of warranty should i expect? (city: raleigh, state: north carolina)",
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 5,
       "ctr": 0,
-      "position": 6.333333333333333,
+      "position": 7.2,
       "previousPosition": null,
       "positionChange": null
     },
@@ -815,22 +878,13 @@
       "positionChange": 3.1428571428571423
     },
     {
-      "keyword": "fall cleanup in raleigh nc",
-      "clicks": 0,
-      "impressions": 4,
-      "ctr": 0,
-      "position": 13,
-      "previousPosition": null,
-      "positionChange": null
-    },
-    {
       "keyword": "fall cleanup landscaping",
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 1,
       "ctr": 0,
-      "position": 50,
-      "previousPosition": null,
-      "positionChange": null
+      "position": 43,
+      "previousPosition": 57,
+      "positionChange": 14
     },
     {
       "keyword": "fall cleanup raleigh, nc",
@@ -853,20 +907,11 @@
     {
       "keyword": "fall landscape clean up",
       "clicks": 0,
-      "impressions": 10,
+      "impressions": 9,
       "ctr": 0,
-      "position": 31.3,
-      "previousPosition": null,
-      "positionChange": null
-    },
-    {
-      "keyword": "fall landscape cleanup",
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0,
-      "position": 18.5,
-      "previousPosition": null,
-      "positionChange": null
+      "position": 33.55555555555556,
+      "previousPosition": 39,
+      "positionChange": 5.444444444444443
     },
     {
       "keyword": "fall lawn clean up",
@@ -880,11 +925,11 @@
     {
       "keyword": "fall yard clean up",
       "clicks": 0,
-      "impressions": 16,
+      "impressions": 15,
       "ctr": 0,
-      "position": 25.375,
-      "previousPosition": 26,
-      "positionChange": 0.625
+      "position": 26.333333333333332,
+      "previousPosition": 22.25,
+      "positionChange": -4.083333333333332
     },
     {
       "keyword": "fall yard clean up checklist",
@@ -898,20 +943,20 @@
     {
       "keyword": "fall yard cleaning",
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 1,
       "ctr": 0,
-      "position": 30.5,
-      "previousPosition": null,
-      "positionChange": null
+      "position": 23,
+      "previousPosition": 38,
+      "positionChange": 15
     },
     {
       "keyword": "fall yard cleanup",
       "clicks": 0,
-      "impressions": 13,
+      "impressions": 9,
       "ctr": 0,
-      "position": 17.692307692307693,
-      "previousPosition": 38,
-      "positionChange": 20.307692307692307
+      "position": 17.444444444444443,
+      "previousPosition": 22.2,
+      "positionChange": 4.755555555555556
     },
     {
       "keyword": "fall yard cleanup checklist",
@@ -941,6 +986,15 @@
       "positionChange": null
     },
     {
+      "keyword": "fescue sod price",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 13,
+      "previousPosition": null,
+      "positionChange": null
+    },
+    {
       "keyword": "focallighting.net blog posts",
       "clicks": 0,
       "impressions": 1,
@@ -961,20 +1015,20 @@
     {
       "keyword": "francis landscaping raleigh",
       "clicks": 0,
-      "impressions": 29,
+      "impressions": 27,
       "ctr": 0,
-      "position": 59.93103448275862,
-      "previousPosition": 45.9375,
-      "positionChange": -13.99353448275862
+      "position": 59.333333333333336,
+      "previousPosition": 48.388888888888886,
+      "positionChange": -10.94444444444445
     },
     {
       "keyword": "francis landscaping raleigh nc",
       "clicks": 0,
-      "impressions": 21,
+      "impressions": 20,
       "ctr": 0,
-      "position": 41.80952380952381,
-      "previousPosition": 45.09090909090909,
-      "positionChange": 3.2813852813852833
+      "position": 41.9,
+      "previousPosition": 44.666666666666664,
+      "positionChange": 2.7666666666666657
     },
     {
       "keyword": "front lawn landscaping",
@@ -1078,11 +1132,11 @@
     {
       "keyword": "garden clean up",
       "clicks": 0,
-      "impressions": 5,
+      "impressions": 4,
       "ctr": 0,
-      "position": 29.2,
-      "previousPosition": null,
-      "positionChange": null
+      "position": 27.25,
+      "previousPosition": 37,
+      "positionChange": 9.75
     },
     {
       "keyword": "garden clean up services",
@@ -1177,36 +1231,36 @@
     {
       "keyword": "garden landscaping",
       "clicks": 0,
-      "impressions": 138,
+      "impressions": 140,
       "ctr": 0,
-      "position": 11.543478260869565,
-      "previousPosition": 11.391304347826088,
-      "positionChange": -0.15217391304347672
+      "position": 11.378571428571428,
+      "previousPosition": 11.698924731182796,
+      "positionChange": 0.32035330261136785
     },
     {
       "keyword": "garden landscaping near me",
       "clicks": 0,
       "impressions": 28,
       "ctr": 0,
-      "position": 5.428571428571429,
-      "previousPosition": 5.5,
-      "positionChange": 0.07142857142857117
+      "position": 5.357142857142857,
+      "previousPosition": 5.666666666666667,
+      "positionChange": 0.3095238095238102
     },
     {
       "keyword": "garden lights landscape",
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 4,
       "ctr": 0,
-      "position": 34.666666666666664,
+      "position": 38.25,
       "previousPosition": null,
       "positionChange": null
     },
     {
       "keyword": "garden lights landscaping",
       "clicks": 0,
-      "impressions": 18,
+      "impressions": 19,
       "ctr": 0,
-      "position": 30.11111111111111,
+      "position": 30.94736842105263,
       "previousPosition": null,
       "positionChange": null
     },
@@ -1231,11 +1285,11 @@
     {
       "keyword": "garden tidy up",
       "clicks": 0,
-      "impressions": 25,
+      "impressions": 31,
       "ctr": 0,
-      "position": 26.4,
+      "position": 26.741935483870968,
       "previousPosition": 34,
-      "positionChange": 7.600000000000001
+      "positionChange": 7.258064516129032
     },
     {
       "keyword": "gardening art",
@@ -1267,11 +1321,11 @@
     {
       "keyword": "garner landscape lighting contractor",
       "clicks": 0,
-      "impressions": 46,
+      "impressions": 47,
       "ctr": 0,
-      "position": 22.67391304347826,
+      "position": 22.659574468085108,
       "previousPosition": 26.333333333333332,
-      "positionChange": 3.6594202898550705
+      "positionChange": 3.6737588652482245
     },
     {
       "keyword": "gn landscapes",
@@ -1310,13 +1364,22 @@
       "positionChange": null
     },
     {
+      "keyword": "growing zones 3 8",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 23.5,
+      "previousPosition": null,
+      "positionChange": null
+    },
+    {
       "keyword": "hamilton landscapes raleigh nc",
       "clicks": 0,
-      "impressions": 15,
+      "impressions": 13,
       "ctr": 0,
-      "position": 54.53333333333333,
-      "previousPosition": 46.77777777777778,
-      "positionChange": -7.755555555555553
+      "position": 54.07692307692308,
+      "previousPosition": 48.72727272727273,
+      "positionChange": -5.349650349650354
     },
     {
       "keyword": "hard scaping",
@@ -1324,6 +1387,15 @@
       "impressions": 1,
       "ctr": 0,
       "position": 15,
+      "previousPosition": null,
+      "positionChange": null
+    },
+    {
+      "keyword": "hardiness zone 8a",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 7,
       "previousPosition": null,
       "positionChange": null
     },
@@ -1348,11 +1420,11 @@
     {
       "keyword": "hardscape companies raleigh nc",
       "clicks": 0,
-      "impressions": 18,
+      "impressions": 17,
       "ctr": 0,
-      "position": 46.833333333333336,
-      "previousPosition": 45.666666666666664,
-      "positionChange": -1.1666666666666714
+      "position": 47.1764705882353,
+      "previousPosition": 45.44444444444444,
+      "positionChange": -1.7320261437908542
     },
     {
       "keyword": "hardscape contractors near me",
@@ -1366,29 +1438,29 @@
     {
       "keyword": "hardscape contractors raleigh",
       "clicks": 0,
-      "impressions": 17,
+      "impressions": 15,
       "ctr": 0,
-      "position": 36.705882352941174,
-      "previousPosition": 28.74074074074074,
-      "positionChange": -7.9651416122004335
+      "position": 37.2,
+      "previousPosition": 28.964285714285715,
+      "positionChange": -8.235714285714288
     },
     {
       "keyword": "hardscape contractors raleigh nc",
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 5,
       "ctr": 0,
-      "position": 33.5,
+      "position": 33.8,
       "previousPosition": null,
       "positionChange": null
     },
     {
       "keyword": "hardscape design raleigh nc",
       "clicks": 0,
-      "impressions": 34,
+      "impressions": 32,
       "ctr": 0,
-      "position": 48.38235294117647,
-      "previousPosition": 38.22222222222222,
-      "positionChange": -10.16013071895425
+      "position": 47.90625,
+      "previousPosition": 40.535714285714285,
+      "positionChange": -7.370535714285715
     },
     {
       "keyword": "hardscape designers near me",
@@ -1402,9 +1474,9 @@
     {
       "keyword": "hardscape installation raleigh nc",
       "clicks": 0,
-      "impressions": 24,
+      "impressions": 25,
       "ctr": 0,
-      "position": 47.083333333333336,
+      "position": 46.72,
       "previousPosition": null,
       "positionChange": null
     },
@@ -1429,38 +1501,38 @@
     {
       "keyword": "hardscape raleigh nc",
       "clicks": 0,
-      "impressions": 20,
+      "impressions": 19,
       "ctr": 0,
-      "position": 39,
-      "previousPosition": 37.26315789473684,
-      "positionChange": -1.7368421052631575
+      "position": 38.8421052631579,
+      "previousPosition": 37.5,
+      "positionChange": -1.3421052631578974
     },
     {
       "keyword": "hardscapes raleigh",
       "clicks": 0,
-      "impressions": 19,
+      "impressions": 18,
       "ctr": 0,
-      "position": 42.78947368421053,
-      "previousPosition": 41.833333333333336,
-      "positionChange": -0.9561403508771917
+      "position": 42.72222222222222,
+      "previousPosition": 41.92,
+      "positionChange": -0.8022222222222197
     },
     {
       "keyword": "hardscapes raleigh nc",
       "clicks": 0,
-      "impressions": 37,
+      "impressions": 33,
       "ctr": 0,
-      "position": 36.729729729729726,
-      "previousPosition": 34.01724137931034,
-      "positionChange": -2.7124883504193846
+      "position": 36.121212121212125,
+      "previousPosition": 34.557377049180324,
+      "positionChange": -1.5638350720318002
     },
     {
       "keyword": "hardscaping",
       "clicks": 0,
-      "impressions": 1467,
+      "impressions": 1566,
       "ctr": 0,
-      "position": 42.31083844580777,
-      "previousPosition": 13.373493975903614,
-      "positionChange": -28.937344469904154
+      "position": 43.65070242656449,
+      "previousPosition": 13.412790697674419,
+      "positionChange": -30.237911728890076
     },
     {
       "keyword": "hardscaping and sod installation combined services nearby (city: raleigh, state: north carolina)",
@@ -1474,11 +1546,11 @@
     {
       "keyword": "hardscaping company raleigh",
       "clicks": 0,
-      "impressions": 23,
+      "impressions": 24,
       "ctr": 0,
-      "position": 54.869565217391305,
+      "position": 54.291666666666664,
       "previousPosition": 55,
-      "positionChange": 0.13043478260869534
+      "positionChange": 0.7083333333333357
     },
     {
       "keyword": "hardscaping company raleigh, nc",
@@ -1494,9 +1566,9 @@
       "clicks": 0,
       "impressions": 36,
       "ctr": 0,
-      "position": 29.444444444444443,
-      "previousPosition": 30.714285714285715,
-      "positionChange": 1.2698412698412724
+      "position": 29.305555555555557,
+      "previousPosition": 30.75,
+      "positionChange": 1.4444444444444429
     },
     {
       "keyword": "hardscaping contractor raleigh, nc",
@@ -1510,9 +1582,9 @@
     {
       "keyword": "hardscaping landscape",
       "clicks": 0,
-      "impressions": 36,
+      "impressions": 37,
       "ctr": 0,
-      "position": 44.416666666666664,
+      "position": 44.4054054054054,
       "previousPosition": null,
       "positionChange": null
     },
@@ -1555,38 +1627,38 @@
     {
       "keyword": "hardscaping raleigh",
       "clicks": 0,
-      "impressions": 77,
+      "impressions": 74,
       "ctr": 0,
-      "position": 27.376623376623378,
-      "previousPosition": 25.56451612903226,
-      "positionChange": -1.8121072475911184
+      "position": 27.2972972972973,
+      "previousPosition": 25.453125,
+      "positionChange": -1.8441722972972983
     },
     {
       "keyword": "hardscaping raleigh nc",
       "clicks": 0,
       "impressions": 94,
       "ctr": 0,
-      "position": 29.45744680851064,
-      "previousPosition": 31.36111111111111,
-      "positionChange": 1.9036643026004718
+      "position": 29.43617021276596,
+      "previousPosition": 31.07894736842105,
+      "positionChange": 1.642777155655093
     },
     {
       "keyword": "hardscaping raleigh, nc",
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 5,
       "ctr": 0,
-      "position": 22.25,
+      "position": 22,
       "previousPosition": 32.66666666666667,
-      "positionChange": 10.416666666666671
+      "positionChange": 10.666666666666671
     },
     {
       "keyword": "hardscaping services raleigh",
       "clicks": 0,
-      "impressions": 18,
+      "impressions": 17,
       "ctr": 0,
-      "position": 47,
-      "previousPosition": 36.88235294117647,
-      "positionChange": -10.117647058823529
+      "position": 47.11764705882353,
+      "previousPosition": 37.333333333333336,
+      "positionChange": -9.784313725490193
     },
     {
       "keyword": "harscaping",
@@ -1600,20 +1672,20 @@
     {
       "keyword": "high end hardscape raleigh nc",
       "clicks": 0,
-      "impressions": 30,
+      "impressions": 28,
       "ctr": 0,
-      "position": 53.43333333333333,
-      "previousPosition": 53.758620689655174,
-      "positionChange": 0.32528735632184436
+      "position": 53.107142857142854,
+      "previousPosition": 54.3,
+      "positionChange": 1.192857142857143
     },
     {
       "keyword": "high end landscape raleigh nc",
       "clicks": 0,
-      "impressions": 37,
+      "impressions": 36,
       "ctr": 0,
-      "position": 42.37837837837838,
-      "previousPosition": 28.303030303030305,
-      "positionChange": -14.075348075348074
+      "position": 42.69444444444444,
+      "previousPosition": 28.515151515151516,
+      "positionChange": -14.179292929292927
     },
     {
       "keyword": "holly springs landscape lighting contractor",
@@ -1652,7 +1724,16 @@
       "positionChange": null
     },
     {
-      "keyword": "house landscaping",
+      "keyword": "how do i choose a good sod installation company in raleigh nc? (city: raleigh, state: north carolina)",
+      "clicks": 0,
+      "impressions": 10,
+      "ctr": 0,
+      "position": 7.8,
+      "previousPosition": 6.4,
+      "positionChange": -1.3999999999999995
+    },
+    {
+      "keyword": "how do i schedule ornamental tree pruning in my area?",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
@@ -1661,20 +1742,11 @@
       "positionChange": null
     },
     {
-      "keyword": "how do i choose a good sod installation company in raleigh nc? (city: raleigh, state: north carolina)",
-      "clicks": 0,
-      "impressions": 10,
-      "ctr": 0,
-      "position": 6.8,
-      "previousPosition": 7.75,
-      "positionChange": 0.9500000000000002
-    },
-    {
-      "keyword": "how do i schedule ornamental tree pruning in my area?",
+      "keyword": "how does peak sodding compare with other sod installation companies in wake county nc? (city: raleigh, state: north carolina)",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
-      "position": 11,
+      "position": 1,
       "previousPosition": null,
       "positionChange": null
     },
@@ -1699,11 +1771,11 @@
     {
       "keyword": "how much does professional sod installation cost in raleigh nc? (city: raleigh, state: north carolina)",
       "clicks": 0,
-      "impressions": 45,
+      "impressions": 46,
       "ctr": 0,
-      "position": 3.533333333333333,
-      "previousPosition": 3.441860465116279,
-      "positionChange": -0.09147286821705425
+      "position": 3.4130434782608696,
+      "previousPosition": 3.4545454545454546,
+      "positionChange": 0.04150197628458496
     },
     {
       "keyword": "how much for sod installation",
@@ -1729,6 +1801,15 @@
       "impressions": 1,
       "ctr": 0,
       "position": 7,
+      "previousPosition": null,
+      "positionChange": null
+    },
+    {
+      "keyword": "how much is sod",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 1,
       "previousPosition": null,
       "positionChange": null
     },
@@ -1762,11 +1843,11 @@
     {
       "keyword": "i just bought a new construction home near raleigh and the backyard is mostly dirt. who can install a new lawn for me? (city: raleigh, state: north carolina)",
       "clicks": 0,
-      "impressions": 9,
+      "impressions": 10,
       "ctr": 0,
-      "position": 1.5555555555555556,
+      "position": 1.5,
       "previousPosition": 2.111111111111111,
-      "positionChange": 0.5555555555555556
+      "positionChange": 0.6111111111111112
     },
     {
       "keyword": "i'm getting a new patio and a new lawn in raleigh nc. which should go in first? (city: raleigh, state: north carolina)",
@@ -1828,8 +1909,8 @@
       "impressions": 1,
       "ctr": 0,
       "position": 9,
-      "previousPosition": 8.154639175257731,
-      "positionChange": -0.8453608247422686
+      "previousPosition": 8.032967032967033,
+      "positionChange": -0.9670329670329672
     },
     {
       "keyword": "is it good for planting",
@@ -1843,11 +1924,11 @@
     {
       "keyword": "is professional sod installation worth it in raleigh nc, or should i install the sod myself? (city: raleigh, state: north carolina)",
       "clicks": 0,
-      "impressions": 9,
+      "impressions": 8,
       "ctr": 0,
-      "position": 6,
-      "previousPosition": 3.7857142857142856,
-      "positionChange": -2.2142857142857144
+      "position": 5.875,
+      "previousPosition": 4,
+      "positionChange": -1.875
     },
     {
       "keyword": "land scapes",
@@ -1915,11 +1996,11 @@
     {
       "keyword": "landscape architect raleigh nc",
       "clicks": 0,
-      "impressions": 14,
+      "impressions": 13,
       "ctr": 0,
-      "position": 65.78571428571429,
-      "previousPosition": 66.3076923076923,
-      "positionChange": 0.5219780219780148
+      "position": 65.76923076923077,
+      "previousPosition": 66.28571428571429,
+      "positionChange": 0.5164835164835182
     },
     {
       "keyword": "landscape architects cary nc",
@@ -1960,11 +2041,11 @@
     {
       "keyword": "landscape architecture raleigh nc",
       "clicks": 0,
-      "impressions": 115,
+      "impressions": 117,
       "ctr": 0,
-      "position": 68.49565217391304,
-      "previousPosition": 70,
-      "positionChange": 1.5043478260869563
+      "position": 68.22222222222223,
+      "previousPosition": 70.5,
+      "positionChange": 2.2777777777777715
     },
     {
       "keyword": "landscape areas",
@@ -1996,18 +2077,18 @@
     {
       "keyword": "landscape companies in raleigh nc",
       "clicks": 0,
-      "impressions": 6,
+      "impressions": 7,
       "ctr": 0,
-      "position": 29.833333333333332,
+      "position": 30.714285714285715,
       "previousPosition": null,
       "positionChange": null
     },
     {
       "keyword": "landscape companies raleigh nc",
       "clicks": 0,
-      "impressions": 6,
+      "impressions": 7,
       "ctr": 0,
-      "position": 27,
+      "position": 26.285714285714285,
       "previousPosition": null,
       "positionChange": null
     },
@@ -2023,11 +2104,11 @@
     {
       "keyword": "landscape contractor raleigh",
       "clicks": 0,
-      "impressions": 14,
+      "impressions": 13,
       "ctr": 0,
-      "position": 28.428571428571427,
-      "previousPosition": 17,
-      "positionChange": -11.428571428571427
+      "position": 28.384615384615383,
+      "previousPosition": 23,
+      "positionChange": -5.384615384615383
     },
     {
       "keyword": "landscape contractor raleigh nc",
@@ -2041,27 +2122,27 @@
     {
       "keyword": "landscape contractors raleigh nc",
       "clicks": 0,
-      "impressions": 21,
+      "impressions": 22,
       "ctr": 0,
-      "position": 31.857142857142858,
+      "position": 31.40909090909091,
       "previousPosition": 26.5,
-      "positionChange": -5.357142857142858
+      "positionChange": -4.90909090909091
     },
     {
       "keyword": "landscape design",
       "clicks": 0,
-      "impressions": 24,
+      "impressions": 23,
       "ctr": 0,
-      "position": 19.166666666666668,
-      "previousPosition": 24,
-      "positionChange": 4.833333333333332
+      "position": 19.608695652173914,
+      "previousPosition": 23.666666666666668,
+      "positionChange": 4.057971014492754
     },
     {
       "keyword": "landscape design build raleigh nc",
       "clicks": 0,
-      "impressions": 16,
+      "impressions": 17,
       "ctr": 0,
-      "position": 52.0625,
+      "position": 51.23529411764706,
       "previousPosition": null,
       "positionChange": null
     },
@@ -2075,11 +2156,29 @@
       "positionChange": null
     },
     {
+      "keyword": "landscape design company raleigh nc",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 41,
+      "previousPosition": null,
+      "positionChange": null
+    },
+    {
       "keyword": "landscape design company raleigh, nc",
       "clicks": 0,
       "impressions": 2,
       "ctr": 0,
       "position": 58,
+      "previousPosition": null,
+      "positionChange": null
+    },
+    {
+      "keyword": "landscape design contractor raleigh, nc",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 29,
       "previousPosition": null,
       "positionChange": null
     },
@@ -2095,18 +2194,18 @@
     {
       "keyword": "landscape design in raleigh nc",
       "clicks": 0,
-      "impressions": 32,
+      "impressions": 26,
       "ctr": 0,
-      "position": 43.125,
-      "previousPosition": 37.407407407407405,
-      "positionChange": -5.717592592592595
+      "position": 44.34615384615385,
+      "previousPosition": 38.15625,
+      "positionChange": -6.189903846153847
     },
     {
       "keyword": "landscape design morrisville nc",
       "clicks": 0,
-      "impressions": 6,
+      "impressions": 7,
       "ctr": 0,
-      "position": 35.5,
+      "position": 35.285714285714285,
       "previousPosition": null,
       "positionChange": null
     },
@@ -2122,11 +2221,11 @@
     {
       "keyword": "landscape design near me",
       "clicks": 0,
-      "impressions": 112,
+      "impressions": 113,
       "ctr": 0,
-      "position": 14.133928571428571,
-      "previousPosition": 15.5,
-      "positionChange": 1.3660714285714288
+      "position": 14.123893805309734,
+      "previousPosition": 15.333333333333334,
+      "positionChange": 1.2094395280235997
     },
     {
       "keyword": "landscape design north carolina",
@@ -2149,45 +2248,36 @@
     {
       "keyword": "landscape design raleigh",
       "clicks": 0,
-      "impressions": 73,
+      "impressions": 66,
       "ctr": 0,
-      "position": 35.06849315068493,
-      "previousPosition": 32.69565217391305,
-      "positionChange": -2.372840976771883
+      "position": 35.196969696969695,
+      "previousPosition": 33.06666666666667,
+      "positionChange": -2.1303030303030255
     },
     {
       "keyword": "landscape design raleigh nc",
       "clicks": 0,
-      "impressions": 306,
+      "impressions": 303,
       "ctr": 0,
-      "position": 38.23529411764706,
-      "previousPosition": 27.773722627737225,
-      "positionChange": -10.461571489909833
+      "position": 38.26732673267327,
+      "previousPosition": 28.055944055944057,
+      "positionChange": -10.211382676729212
     },
     {
       "keyword": "landscape design raleigh, nc",
       "clicks": 0,
-      "impressions": 2,
-      "ctr": 0,
-      "position": 28.5,
-      "previousPosition": 20.666666666666668,
-      "positionChange": -7.833333333333332
-    },
-    {
-      "keyword": "landscape design service wesley chapel, north carolina",
-      "clicks": 0,
       "impressions": 1,
       "ctr": 0,
-      "position": 75,
-      "previousPosition": null,
-      "positionChange": null
+      "position": 26,
+      "previousPosition": 23.25,
+      "positionChange": -2.75
     },
     {
       "keyword": "landscape designer",
       "clicks": 0,
-      "impressions": 6,
+      "impressions": 7,
       "ctr": 0,
-      "position": 20.333333333333332,
+      "position": 19.714285714285715,
       "previousPosition": null,
       "positionChange": null
     },
@@ -2212,20 +2302,20 @@
     {
       "keyword": "landscape designer near me",
       "clicks": 0,
-      "impressions": 26,
+      "impressions": 28,
       "ctr": 0,
-      "position": 15.692307692307692,
+      "position": 16,
       "previousPosition": null,
       "positionChange": null
     },
     {
       "keyword": "landscape designer raleigh",
       "clicks": 0,
-      "impressions": 37,
+      "impressions": 36,
       "ctr": 0,
-      "position": 44.270270270270274,
-      "previousPosition": 45.90909090909091,
-      "positionChange": 1.6388206388206328
+      "position": 43.833333333333336,
+      "previousPosition": 46.59090909090909,
+      "positionChange": 2.757575757575758
     },
     {
       "keyword": "landscape designer raleigh nc",
@@ -2233,8 +2323,8 @@
       "impressions": 24,
       "ctr": 0,
       "position": 57.125,
-      "previousPosition": 36.083333333333336,
-      "positionChange": -21.041666666666664
+      "previousPosition": 36.45454545454545,
+      "positionChange": -20.670454545454547
     },
     {
       "keyword": "landscape designer raleigh, nc",
@@ -2248,11 +2338,11 @@
     {
       "keyword": "landscape designers in raleigh nc",
       "clicks": 0,
-      "impressions": 28,
+      "impressions": 27,
       "ctr": 0,
-      "position": 50.57142857142857,
-      "previousPosition": 41,
-      "positionChange": -9.57142857142857
+      "position": 50.81481481481482,
+      "previousPosition": 41.65217391304348,
+      "positionChange": -9.16264090177134
     },
     {
       "keyword": "landscape designers near me",
@@ -2266,18 +2356,18 @@
     {
       "keyword": "landscape designers raleigh nc",
       "clicks": 0,
-      "impressions": 27,
+      "impressions": 26,
       "ctr": 0,
-      "position": 43.18518518518518,
-      "previousPosition": 38.75,
-      "positionChange": -4.435185185185183
+      "position": 43.34615384615385,
+      "previousPosition": 39.4375,
+      "positionChange": -3.9086538461538467
     },
     {
       "keyword": "landscape drainage raleigh nc",
       "clicks": 0,
-      "impressions": 19,
+      "impressions": 20,
       "ctr": 0,
-      "position": 31.94736842105263,
+      "position": 31.8,
       "previousPosition": null,
       "positionChange": null
     },
@@ -2293,9 +2383,9 @@
     {
       "keyword": "landscape ideas for north carolina",
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0,
-      "position": 24,
+      "position": 25,
       "previousPosition": null,
       "positionChange": null
     },
@@ -2320,11 +2410,11 @@
     {
       "keyword": "landscape installation raleigh nc",
       "clicks": 0,
-      "impressions": 20,
+      "impressions": 21,
       "ctr": 0,
-      "position": 25,
+      "position": 24.714285714285715,
       "previousPosition": 25,
-      "positionChange": 0
+      "positionChange": 0.2857142857142847
     },
     {
       "keyword": "landscape installation raleigh, nc",
@@ -2347,9 +2437,9 @@
     {
       "keyword": "landscape lighting cary nc",
       "clicks": 0,
-      "impressions": 12,
+      "impressions": 14,
       "ctr": 0,
-      "position": 44.5,
+      "position": 42.57142857142857,
       "previousPosition": null,
       "positionChange": null
     },
@@ -2381,13 +2471,22 @@
       "positionChange": 1.3333333333333321
     },
     {
+      "keyword": "landscape lighting company downtown cary park",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 6,
+      "previousPosition": null,
+      "positionChange": null
+    },
+    {
       "keyword": "landscape lighting company downtown raleigh",
       "clicks": 0,
       "impressions": 26,
       "ctr": 0,
-      "position": 33.73076923076923,
-      "previousPosition": 39.61538461538461,
-      "positionChange": 5.88461538461538
+      "position": 33.30769230769231,
+      "previousPosition": 39.714285714285715,
+      "positionChange": 6.406593406593409
     },
     {
       "keyword": "landscape lighting company in knightdale, nc",
@@ -2401,63 +2500,63 @@
     {
       "keyword": "landscape lighting company jc raulston arboretum",
       "clicks": 0,
-      "impressions": 26,
+      "impressions": 27,
       "ctr": 0,
-      "position": 40.03846153846154,
+      "position": 40.370370370370374,
       "previousPosition": null,
       "positionChange": null
     },
     {
       "keyword": "landscape lighting company marbles kids museum",
       "clicks": 0,
-      "impressions": 29,
+      "impressions": 28,
       "ctr": 0,
-      "position": 59.89655172413793,
-      "previousPosition": 61.75,
-      "positionChange": 1.8534482758620712
+      "position": 59.5,
+      "previousPosition": 62.642857142857146,
+      "positionChange": 3.142857142857146
     },
     {
       "keyword": "landscape lighting company mordecai historic park",
       "clicks": 0,
-      "impressions": 32,
+      "impressions": 35,
       "ctr": 0,
-      "position": 28.25,
-      "previousPosition": 36.30769230769231,
-      "positionChange": 8.057692307692307
+      "position": 27.6,
+      "previousPosition": 35.785714285714285,
+      "positionChange": 8.185714285714283
     },
     {
       "keyword": "landscape lighting company north carolina museum of natural sciences",
       "clicks": 0,
-      "impressions": 43,
+      "impressions": 47,
       "ctr": 0,
-      "position": 37.30232558139535,
-      "previousPosition": 46.69230769230769,
-      "positionChange": 9.389982110912342
+      "position": 37,
+      "previousPosition": 47.61538461538461,
+      "positionChange": 10.615384615384613
     },
     {
       "keyword": "landscape lighting company pope house museum",
       "clicks": 0,
       "impressions": 38,
       "ctr": 0,
-      "position": 34.94736842105263,
-      "previousPosition": 41.833333333333336,
-      "positionChange": 6.885964912280706
+      "position": 34.10526315789474,
+      "previousPosition": 41.53846153846154,
+      "positionChange": 7.4331983805668
     },
     {
       "keyword": "landscape lighting company pullen park",
       "clicks": 0,
       "impressions": 20,
       "ctr": 0,
-      "position": 37.25,
-      "previousPosition": 44.18181818181818,
-      "positionChange": 6.93181818181818
+      "position": 37.45,
+      "previousPosition": 43.416666666666664,
+      "positionChange": 5.9666666666666615
     },
     {
       "keyword": "landscape lighting company raleigh nc",
       "clicks": 0,
-      "impressions": 6,
+      "impressions": 7,
       "ctr": 0,
-      "position": 33.166666666666664,
+      "position": 32.285714285714285,
       "previousPosition": null,
       "positionChange": null
     },
@@ -2475,9 +2574,9 @@
       "clicks": 0,
       "impressions": 28,
       "ctr": 0,
-      "position": 37.535714285714285,
-      "previousPosition": 38,
-      "positionChange": 0.4642857142857153
+      "position": 36.17857142857143,
+      "previousPosition": 38.666666666666664,
+      "positionChange": 2.4880952380952337
     },
     {
       "keyword": "landscape lighting contractor arboretum at johnston community college",
@@ -2500,27 +2599,27 @@
     {
       "keyword": "landscape lighting contractor clayton community park",
       "clicks": 0,
-      "impressions": 24,
+      "impressions": 25,
       "ctr": 0,
-      "position": 18.166666666666668,
-      "previousPosition": 19.15,
-      "positionChange": 0.9833333333333307
+      "position": 17.36,
+      "previousPosition": 19.238095238095237,
+      "positionChange": 1.8780952380952378
     },
     {
       "keyword": "landscape lighting contractor downtown raleigh",
       "clicks": 0,
-      "impressions": 43,
+      "impressions": 46,
       "ctr": 0,
-      "position": 24.302325581395348,
-      "previousPosition": 27.105263157894736,
-      "positionChange": 2.8029375764993887
+      "position": 24.17391304347826,
+      "previousPosition": 27.1,
+      "positionChange": 2.92608695652174
     },
     {
       "keyword": "landscape lighting contractor in cary, nc",
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 4,
       "ctr": 0,
-      "position": 6.666666666666667,
+      "position": 13.5,
       "previousPosition": null,
       "positionChange": null
     },
@@ -2536,83 +2635,83 @@
     {
       "keyword": "landscape lighting contractor in raleigh, nc",
       "clicks": 0,
-      "impressions": 32,
+      "impressions": 35,
       "ctr": 0,
-      "position": 25.3125,
+      "position": 24.742857142857144,
       "previousPosition": 25.5,
-      "positionChange": 0.1875
+      "positionChange": 0.7571428571428562
     },
     {
       "keyword": "landscape lighting contractor jc raulston arboretum",
       "clicks": 0,
-      "impressions": 57,
+      "impressions": 56,
       "ctr": 0,
-      "position": 28.964912280701753,
-      "previousPosition": 35.1578947368421,
-      "positionChange": 6.192982456140349
+      "position": 28.428571428571427,
+      "previousPosition": 34.52173913043478,
+      "positionChange": 6.093167701863354
     },
     {
       "keyword": "landscape lighting contractor marbles kids museum",
       "clicks": 0,
-      "impressions": 45,
+      "impressions": 46,
       "ctr": 0,
-      "position": 25.555555555555557,
-      "previousPosition": 27.68421052631579,
-      "positionChange": 2.128654970760234
+      "position": 25.08695652173913,
+      "previousPosition": 27.2,
+      "positionChange": 2.1130434782608702
     },
     {
       "keyword": "landscape lighting contractor mordecai historic park",
       "clicks": 0,
-      "impressions": 62,
+      "impressions": 72,
       "ctr": 0,
-      "position": 16.693548387096776,
-      "previousPosition": 21.38888888888889,
-      "positionChange": 4.6953405017921135
+      "position": 17.180555555555557,
+      "previousPosition": 21.42105263157895,
+      "positionChange": 4.2404970760233915
     },
     {
       "keyword": "landscape lighting contractor north carolina museum of natural sciences",
       "clicks": 0,
-      "impressions": 66,
+      "impressions": 68,
       "ctr": 0,
-      "position": 37.515151515151516,
-      "previousPosition": 29.8,
-      "positionChange": -7.715151515151515
+      "position": 37.0735294117647,
+      "previousPosition": 29.875,
+      "positionChange": -7.198529411764703
     },
     {
       "keyword": "landscape lighting contractor pope house museum",
       "clicks": 0,
-      "impressions": 84,
+      "impressions": 101,
       "ctr": 0,
-      "position": 25.61904761904762,
-      "previousPosition": 25.047619047619047,
-      "positionChange": -0.571428571428573
+      "position": 24.980198019801982,
+      "previousPosition": 24.727272727272727,
+      "positionChange": -0.25292529252925533
     },
     {
       "keyword": "landscape lighting contractor pullen park",
       "clicks": 0,
-      "impressions": 41,
+      "impressions": 46,
       "ctr": 0,
-      "position": 25.5609756097561,
-      "previousPosition": 26.058823529411764,
-      "positionChange": 0.49784791965566555
+      "position": 24.956521739130434,
+      "previousPosition": 26.055555555555557,
+      "positionChange": 1.0990338164251234
     },
     {
       "keyword": "landscape lighting contractor stillwaters farm",
       "clicks": 0,
-      "impressions": 47,
+      "impressions": 56,
       "ctr": 0,
-      "position": 8.170212765957448,
-      "previousPosition": 10.333333333333334,
-      "positionChange": 2.163120567375886
+      "position": 7.625,
+      "previousPosition": 10.391304347826088,
+      "positionChange": 2.766304347826088
     },
     {
       "keyword": "landscape lighting contractor whole brain escape",
       "clicks": 0,
-      "impressions": 62,
+      "impressions": 71,
       "ctr": 0,
-      "position": 18.225806451612904,
-      "previousPosition": 29.454545454545453,
-      "positionChange": 11.22873900293255
+      "position": 16.028169014084508,
+      "previousPosition": 29.8,
+      "positionChange": 13.771830985915493
     },
     {
       "keyword": "landscape lighting contractor william b. umstead state park",
@@ -2653,38 +2752,38 @@
     {
       "keyword": "landscape lighting installation in garner, nc",
       "clicks": 0,
-      "impressions": 7,
+      "impressions": 6,
       "ctr": 0,
-      "position": 37.714285714285715,
-      "previousPosition": 32.33333333333333,
-      "positionChange": -5.380952380952387
+      "position": 37.833333333333336,
+      "previousPosition": 32.888888888888886,
+      "positionChange": -4.94444444444445
     },
     {
       "keyword": "landscape lighting installation raleigh",
       "clicks": 0,
       "impressions": 18,
       "ctr": 0,
-      "position": 24.72222222222222,
-      "previousPosition": 25.63157894736842,
-      "positionChange": 0.9093567251461998
+      "position": 25.38888888888889,
+      "previousPosition": 25.15,
+      "positionChange": -0.2388888888888907
     },
     {
       "keyword": "landscape lighting installation raleigh nc",
       "clicks": 0,
-      "impressions": 54,
+      "impressions": 47,
       "ctr": 0,
-      "position": 30.64814814814815,
-      "previousPosition": 38.6578947368421,
-      "positionChange": 8.009746588693954
+      "position": 29.574468085106382,
+      "previousPosition": 38.77777777777778,
+      "positionChange": 9.203309692671397
     },
     {
       "keyword": "landscape lighting installations ava gardner museum",
       "clicks": 0,
       "impressions": 36,
       "ctr": 0,
-      "position": 4.666666666666666,
-      "previousPosition": null,
-      "positionChange": null
+      "position": 4.611111111111111,
+      "previousPosition": 3,
+      "positionChange": -1.6111111111111107
     },
     {
       "keyword": "landscape lighting installations clayton community park",
@@ -2698,47 +2797,47 @@
     {
       "keyword": "landscape lighting installations downtown cary park",
       "clicks": 0,
-      "impressions": 33,
+      "impressions": 36,
       "ctr": 0,
-      "position": 54.36363636363637,
+      "position": 54.416666666666664,
       "previousPosition": 65.4,
-      "positionChange": 11.036363636363639
+      "positionChange": 10.983333333333341
     },
     {
       "keyword": "landscape lighting installations downtown raleigh",
       "clicks": 0,
       "impressions": 50,
       "ctr": 0,
-      "position": 26.08,
-      "previousPosition": 36.13333333333333,
-      "positionChange": 10.053333333333335
+      "position": 25.82,
+      "previousPosition": 36.4375,
+      "positionChange": 10.6175
     },
     {
       "keyword": "landscape lighting installations historic oak view county park",
       "clicks": 0,
-      "impressions": 33,
+      "impressions": 34,
       "ctr": 0,
-      "position": 31.363636363636363,
+      "position": 31.58823529411765,
       "previousPosition": 40,
-      "positionChange": 8.636363636363637
+      "positionChange": 8.411764705882351
     },
     {
       "keyword": "landscape lighting installations in raleigh, nc",
       "clicks": 0,
       "impressions": 36,
       "ctr": 0,
-      "position": 37.166666666666664,
-      "previousPosition": 53.62068965517241,
-      "positionChange": 16.45402298850575
+      "position": 36.388888888888886,
+      "previousPosition": 53.42857142857143,
+      "positionChange": 17.039682539682545
     },
     {
       "keyword": "landscape lighting installations jc raulston arboretum",
       "clicks": 0,
       "impressions": 50,
       "ctr": 0,
-      "position": 38.76,
-      "previousPosition": 39.90909090909091,
-      "positionChange": 1.1490909090909085
+      "position": 38.72,
+      "previousPosition": 39.833333333333336,
+      "positionChange": 1.1133333333333368
     },
     {
       "keyword": "landscape lighting installations johnston county museum",
@@ -2752,56 +2851,56 @@
     {
       "keyword": "landscape lighting installations marbles kids museum",
       "clicks": 0,
-      "impressions": 37,
+      "impressions": 41,
       "ctr": 0,
-      "position": 44.027027027027025,
-      "previousPosition": 45.285714285714285,
-      "positionChange": 1.2586872586872602
+      "position": 42.951219512195124,
+      "previousPosition": 45.53333333333333,
+      "positionChange": 2.5821138211382078
     },
     {
       "keyword": "landscape lighting installations mordecai historic park",
       "clicks": 0,
-      "impressions": 52,
+      "impressions": 55,
       "ctr": 0,
-      "position": 27.73076923076923,
-      "previousPosition": 39.4375,
-      "positionChange": 11.70673076923077
+      "position": 26.69090909090909,
+      "previousPosition": 39.529411764705884,
+      "positionChange": 12.838502673796793
     },
     {
       "keyword": "landscape lighting installations north carolina museum of natural sciences",
       "clicks": 0,
-      "impressions": 50,
+      "impressions": 49,
       "ctr": 0,
-      "position": 40.16,
-      "previousPosition": 59.285714285714285,
-      "positionChange": 19.125714285714288
+      "position": 38.55102040816327,
+      "previousPosition": 60.27272727272727,
+      "positionChange": 21.721706864564005
     },
     {
       "keyword": "landscape lighting installations pope house museum",
       "clicks": 0,
-      "impressions": 47,
+      "impressions": 49,
       "ctr": 0,
-      "position": 27.680851063829788,
-      "previousPosition": 30.428571428571427,
-      "positionChange": 2.747720364741639
+      "position": 27.244897959183675,
+      "previousPosition": 30.2,
+      "positionChange": 2.9551020408163247
     },
     {
       "keyword": "landscape lighting installations pullen park",
       "clicks": 0,
       "impressions": 37,
       "ctr": 0,
-      "position": 33.83783783783784,
-      "previousPosition": 41.42857142857143,
-      "positionChange": 7.590733590733592
+      "position": 33.5945945945946,
+      "previousPosition": 41.2,
+      "positionChange": 7.605405405405406
     },
     {
       "keyword": "landscape lighting installations stillwaters farm",
       "clicks": 0,
-      "impressions": 50,
+      "impressions": 52,
       "ctr": 0,
-      "position": 12.88,
-      "previousPosition": 19.842105263157894,
-      "positionChange": 6.962105263157893
+      "position": 12.461538461538462,
+      "previousPosition": 19.6,
+      "positionChange": 7.13846153846154
     },
     {
       "keyword": "landscape lighting installations wayne county museum",
@@ -2817,18 +2916,18 @@
       "clicks": 0,
       "impressions": 85,
       "ctr": 0,
-      "position": 10.929411764705883,
-      "previousPosition": 10.08695652173913,
-      "positionChange": -0.8424552429667518
+      "position": 10.91764705882353,
+      "previousPosition": 10.217391304347826,
+      "positionChange": -0.7002557544757035
     },
     {
       "keyword": "landscape lighting installations william b. umstead state park",
       "clicks": 0,
       "impressions": 22,
       "ctr": 0,
-      "position": 37.13636363636363,
-      "previousPosition": 12,
-      "positionChange": -25.136363636363633
+      "position": 35.5,
+      "previousPosition": 29.5,
+      "positionChange": -6
     },
     {
       "keyword": "landscape lighting maiden nc",
@@ -2851,20 +2950,20 @@
     {
       "keyword": "landscape lighting raleigh",
       "clicks": 0,
-      "impressions": 84,
+      "impressions": 81,
       "ctr": 0,
-      "position": 27.785714285714285,
-      "previousPosition": 29.220338983050848,
-      "positionChange": 1.434624697336563
+      "position": 26.617283950617285,
+      "previousPosition": 30.483870967741936,
+      "positionChange": 3.866587017124651
     },
     {
       "keyword": "landscape lighting raleigh nc",
       "clicks": 0,
-      "impressions": 55,
+      "impressions": 59,
       "ctr": 0,
-      "position": 21.30909090909091,
-      "previousPosition": 20.166666666666668,
-      "positionChange": -1.1424242424242408
+      "position": 20.915254237288135,
+      "previousPosition": 20,
+      "positionChange": -0.9152542372881349
     },
     {
       "keyword": "landscape lighting raleigh, nc",
@@ -2899,17 +2998,17 @@
       "impressions": 7,
       "ctr": 0,
       "position": 24.857142857142858,
-      "previousPosition": 26.5,
-      "positionChange": 1.6428571428571423
+      "previousPosition": 25.77777777777778,
+      "positionChange": 0.9206349206349209
     },
     {
       "keyword": "landscape lighting solutions in raleigh, nc",
       "clicks": 0,
-      "impressions": 45,
+      "impressions": 48,
       "ctr": 0,
-      "position": 36.75555555555555,
-      "previousPosition": 55.892857142857146,
-      "positionChange": 19.137301587301593
+      "position": 36.1875,
+      "previousPosition": 55.714285714285715,
+      "positionChange": 19.526785714285715
     },
     {
       "keyword": "landscape lighting system contractor arboretum at johnston community college",
@@ -2923,20 +3022,20 @@
     {
       "keyword": "landscape lighting system contractor clayton community park",
       "clicks": 0,
-      "impressions": 31,
+      "impressions": 30,
       "ctr": 0,
-      "position": 16.58064516129032,
-      "previousPosition": 16.5,
-      "positionChange": -0.08064516129032029
+      "position": 16.366666666666667,
+      "previousPosition": 17.5,
+      "positionChange": 1.1333333333333329
     },
     {
       "keyword": "landscape lighting system contractor downtown raleigh",
       "clicks": 0,
-      "impressions": 42,
+      "impressions": 45,
       "ctr": 0,
-      "position": 31.571428571428573,
-      "previousPosition": 31.142857142857142,
-      "positionChange": -0.4285714285714306
+      "position": 30.933333333333334,
+      "previousPosition": 30.933333333333334,
+      "positionChange": 0
     },
     {
       "keyword": "landscape lighting system contractor in cary, nc",
@@ -2952,72 +3051,63 @@
       "clicks": 0,
       "impressions": 57,
       "ctr": 0,
-      "position": 22.43859649122807,
-      "previousPosition": 38.46666666666667,
-      "positionChange": 16.0280701754386
+      "position": 22.157894736842106,
+      "previousPosition": 37.9375,
+      "positionChange": 15.779605263157894
     },
     {
       "keyword": "landscape lighting system contractor marbles kids museum",
       "clicks": 0,
-      "impressions": 84,
+      "impressions": 89,
       "ctr": 0,
-      "position": 24.547619047619047,
-      "previousPosition": 40.54545454545455,
-      "positionChange": 15.9978354978355
+      "position": 23.89887640449438,
+      "previousPosition": 41,
+      "positionChange": 17.10112359550562
     },
     {
       "keyword": "landscape lighting system contractor mordecai historic park",
       "clicks": 0,
-      "impressions": 118,
+      "impressions": 121,
       "ctr": 0,
-      "position": 21.652542372881356,
-      "previousPosition": 26.235294117647058,
-      "positionChange": 4.582751744765702
+      "position": 21.950413223140497,
+      "previousPosition": 26.166666666666668,
+      "positionChange": 4.2162534435261705
     },
     {
       "keyword": "landscape lighting system contractor north carolina museum of natural sciences",
       "clicks": 0,
-      "impressions": 59,
+      "impressions": 60,
       "ctr": 0,
-      "position": 19.610169491525422,
-      "previousPosition": 31.105263157894736,
-      "positionChange": 11.495093666369314
+      "position": 19.15,
+      "previousPosition": 31.1,
+      "positionChange": 11.950000000000003
     },
     {
       "keyword": "landscape lighting system contractor pope house museum",
       "clicks": 0,
-      "impressions": 66,
+      "impressions": 67,
       "ctr": 0,
-      "position": 18.21212121212121,
-      "previousPosition": 23.12121212121212,
-      "positionChange": 4.90909090909091
+      "position": 18.16417910447761,
+      "previousPosition": 22.818181818181817,
+      "positionChange": 4.654002713704205
     },
     {
       "keyword": "landscape lighting system contractor pullen park",
       "clicks": 0,
-      "impressions": 14,
+      "impressions": 19,
       "ctr": 0,
-      "position": 20,
+      "position": 19.473684210526315,
       "previousPosition": 25.083333333333332,
-      "positionChange": 5.083333333333332
+      "positionChange": 5.609649122807017
     },
     {
       "keyword": "landscape lighting system contractor whole brain escape",
       "clicks": 0,
-      "impressions": 69,
+      "impressions": 71,
       "ctr": 0,
-      "position": 17.246376811594203,
-      "previousPosition": 24.63888888888889,
-      "positionChange": 7.392512077294686
-    },
-    {
-      "keyword": "landscape lighting system contractor william b. umstead state park",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 14,
-      "previousPosition": 10.2,
-      "positionChange": -3.8000000000000007
+      "position": 16.309859154929576,
+      "previousPosition": 25.07894736842105,
+      "positionChange": 8.769088213491475
     },
     {
       "keyword": "landscape lighting wake forest",
@@ -3058,29 +3148,38 @@
     {
       "keyword": "landscape process for homes",
       "clicks": 0,
-      "impressions": 43,
+      "impressions": 42,
       "ctr": 0,
-      "position": 19.976744186046513,
-      "previousPosition": 19.5,
-      "positionChange": -0.47674418604651336
+      "position": 19.833333333333332,
+      "previousPosition": 19.782608695652176,
+      "positionChange": -0.05072463768115654
     },
     {
       "keyword": "landscape pruning",
       "clicks": 0,
       "impressions": 14,
       "ctr": 0,
-      "position": 54.57142857142857,
-      "previousPosition": 41,
-      "positionChange": -13.57142857142857
+      "position": 55,
+      "previousPosition": 44.5,
+      "positionChange": -10.5
     },
     {
       "keyword": "landscape raleigh nc",
       "clicks": 0,
-      "impressions": 22,
+      "impressions": 21,
       "ctr": 0,
-      "position": 28,
-      "previousPosition": 13.4,
-      "positionChange": -14.6
+      "position": 28.142857142857142,
+      "previousPosition": 15.333333333333334,
+      "positionChange": -12.809523809523808
+    },
+    {
+      "keyword": "landscape renovation raleigh nc",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 26,
+      "previousPosition": null,
+      "positionChange": null
     },
     {
       "keyword": "landscape to light",
@@ -3097,8 +3196,8 @@
       "impressions": 21,
       "ctr": 0,
       "position": 20.523809523809526,
-      "previousPosition": 19.714285714285715,
-      "positionChange": -0.8095238095238102
+      "previousPosition": 19.923076923076923,
+      "positionChange": -0.6007326007326022
     },
     {
       "keyword": "landscaper raleigh nc",
@@ -3132,9 +3231,9 @@
       "clicks": 0,
       "impressions": 17,
       "ctr": 0,
-      "position": 36.1764705882353,
-      "previousPosition": 58,
-      "positionChange": 21.823529411764703
+      "position": 35.8235294117647,
+      "previousPosition": 42,
+      "positionChange": 6.176470588235297
     },
     {
       "keyword": "landscapers north london",
@@ -3148,38 +3247,38 @@
     {
       "keyword": "landscapers north raleigh",
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 1,
       "ctr": 0,
-      "position": 20.5,
-      "previousPosition": null,
-      "positionChange": null
+      "position": 21,
+      "previousPosition": 20,
+      "positionChange": -1
     },
     {
       "keyword": "landscapers raleigh",
       "clicks": 0,
       "impressions": 34,
       "ctr": 0,
-      "position": 15.823529411764707,
-      "previousPosition": 12,
-      "positionChange": -3.8235294117647065
+      "position": 15.558823529411764,
+      "previousPosition": 13.666666666666666,
+      "positionChange": -1.8921568627450984
     },
     {
       "keyword": "landscapers raleigh nc",
       "clicks": 0,
-      "impressions": 59,
+      "impressions": 61,
       "ctr": 0,
-      "position": 23.203389830508474,
+      "position": 22.918032786885245,
       "previousPosition": 12.090909090909092,
-      "positionChange": -11.112480739599382
+      "positionChange": -10.827123695976153
     },
     {
       "keyword": "landscapes",
       "clicks": 0,
-      "impressions": 31,
+      "impressions": 29,
       "ctr": 0,
-      "position": 8.161290322580644,
-      "previousPosition": 8.214285714285715,
-      "positionChange": 0.05299539170507117
+      "position": 8.137931034482758,
+      "previousPosition": 8.25,
+      "positionChange": 0.11206896551724199
     },
     {
       "keyword": "landscapes & gardens",
@@ -3193,11 +3292,11 @@
     {
       "keyword": "landscapes raleigh nc",
       "clicks": 0,
-      "impressions": 16,
+      "impressions": 15,
       "ctr": 0,
-      "position": 16.1875,
-      "previousPosition": 18.9,
-      "positionChange": 2.7124999999999986
+      "position": 15.933333333333334,
+      "previousPosition": 19,
+      "positionChange": 3.0666666666666664
     },
     {
       "keyword": "landscaping",
@@ -3247,9 +3346,9 @@
     {
       "keyword": "landscaping companies in raleigh nc",
       "clicks": 0,
-      "impressions": 70,
+      "impressions": 75,
       "ctr": 0,
-      "position": 25.7,
+      "position": 25.573333333333334,
       "previousPosition": null,
       "positionChange": null
     },
@@ -3265,29 +3364,29 @@
     {
       "keyword": "landscaping companies raleigh nc",
       "clicks": 0,
-      "impressions": 61,
+      "impressions": 67,
       "ctr": 0,
-      "position": 25.852459016393443,
+      "position": 25.62686567164179,
       "previousPosition": null,
       "positionChange": null
     },
     {
       "keyword": "landscaping design raleigh",
       "clicks": 0,
-      "impressions": 37,
+      "impressions": 32,
       "ctr": 0,
-      "position": 41.75675675675676,
-      "previousPosition": 22.444444444444443,
-      "positionChange": -19.312312312312315
+      "position": 40.65625,
+      "previousPosition": 27.06451612903226,
+      "positionChange": -13.59173387096774
     },
     {
       "keyword": "landscaping design raleigh nc",
       "clicks": 0,
-      "impressions": 32,
+      "impressions": 31,
       "ctr": 0,
-      "position": 44.40625,
-      "previousPosition": 35.666666666666664,
-      "positionChange": -8.739583333333336
+      "position": 44.61290322580645,
+      "previousPosition": 36.208333333333336,
+      "positionChange": -8.404569892473113
     },
     {
       "keyword": "landscaping faqs garner nc",
@@ -3337,11 +3436,11 @@
     {
       "keyword": "landscaping in raleigh nc",
       "clicks": 0,
-      "impressions": 9,
+      "impressions": 8,
       "ctr": 0,
-      "position": 23.666666666666668,
-      "previousPosition": 12.666666666666666,
-      "positionChange": -11.000000000000002
+      "position": 23.125,
+      "previousPosition": 16.5,
+      "positionChange": -6.625
     },
     {
       "keyword": "landscaping light contractors nc",
@@ -3349,6 +3448,15 @@
       "impressions": 1,
       "ctr": 0,
       "position": 44,
+      "previousPosition": null,
+      "positionChange": null
+    },
+    {
+      "keyword": "landscaping matters raleigh nc",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 8,
       "previousPosition": null,
       "positionChange": null
     },
@@ -3373,20 +3481,20 @@
     {
       "keyword": "landscaping raleigh",
       "clicks": 0,
-      "impressions": 169,
+      "impressions": 176,
       "ctr": 0,
-      "position": 13.810650887573965,
-      "previousPosition": 17.333333333333332,
-      "positionChange": 3.522682445759367
+      "position": 13.596590909090908,
+      "previousPosition": 17.666666666666668,
+      "positionChange": 4.07007575757576
     },
     {
       "keyword": "landscaping raleigh nc",
       "clicks": 0,
-      "impressions": 189,
+      "impressions": 203,
       "ctr": 0,
-      "position": 16,
-      "previousPosition": 69.58333333333333,
-      "positionChange": 53.58333333333333
+      "position": 15.694581280788178,
+      "previousPosition": 61.68181818181818,
+      "positionChange": 45.98723690103
     },
     {
       "keyword": "landscaping raleigh, nc",
@@ -3409,9 +3517,9 @@
     {
       "keyword": "landscaping sodding",
       "clicks": 0,
-      "impressions": 15,
+      "impressions": 16,
       "ctr": 0,
-      "position": 90.26666666666667,
+      "position": 89.875,
       "previousPosition": null,
       "positionChange": null
     },
@@ -3441,15 +3549,6 @@
       "position": 11,
       "previousPosition": null,
       "positionChange": null
-    },
-    {
-      "keyword": "lawn art",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 14,
-      "previousPosition": 13,
-      "positionChange": -1
     },
     {
       "keyword": "led landscape lighting installation raleigh",
@@ -3501,18 +3600,18 @@
       "clicks": 0,
       "impressions": 25,
       "ctr": 0,
-      "position": 18.6,
-      "previousPosition": 14.28,
-      "positionChange": -4.320000000000002
+      "position": 18.52,
+      "previousPosition": 14.2,
+      "positionChange": -4.32
     },
     {
       "keyword": "luxury hardscape raleigh nc",
       "clicks": 0,
-      "impressions": 21,
+      "impressions": 20,
       "ctr": 0,
-      "position": 61.95238095238095,
-      "previousPosition": 58.61538461538461,
-      "positionChange": -3.336996336996336
+      "position": 62.35,
+      "previousPosition": 58.285714285714285,
+      "positionChange": -4.064285714285717
     },
     {
       "keyword": "luxury residential landscaping raleigh",
@@ -3553,11 +3652,11 @@
     {
       "keyword": "mulch removal",
       "clicks": 0,
-      "impressions": 22,
+      "impressions": 23,
       "ctr": 0,
-      "position": 56.72727272727273,
-      "previousPosition": null,
-      "positionChange": null
+      "position": 57.34782608695652,
+      "previousPosition": 51,
+      "positionChange": -6.347826086956523
     },
     {
       "keyword": "mulch removal service",
@@ -3580,9 +3679,9 @@
     {
       "keyword": "mulching raleigh, nc",
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 5,
       "ctr": 0,
-      "position": 23.25,
+      "position": 22.6,
       "previousPosition": null,
       "positionChange": null
     },
@@ -3652,18 +3751,18 @@
     {
       "keyword": "native landscaping",
       "clicks": 0,
-      "impressions": 21,
+      "impressions": 20,
       "ctr": 0,
-      "position": 89,
-      "previousPosition": null,
-      "positionChange": null
+      "position": 89.15,
+      "previousPosition": 86,
+      "positionChange": -3.1500000000000057
     },
     {
       "keyword": "native plant landscape design",
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 4,
       "ctr": 0,
-      "position": 70.33333333333333,
+      "position": 66.75,
       "previousPosition": null,
       "positionChange": null
     },
@@ -3715,11 +3814,11 @@
     {
       "keyword": "native plant landscaping columbia",
       "clicks": 0,
-      "impressions": 40,
+      "impressions": 42,
       "ctr": 0,
-      "position": 56.6,
+      "position": 56.095238095238095,
       "previousPosition": 57,
-      "positionChange": 0.3999999999999986
+      "positionChange": 0.9047619047619051
     },
     {
       "keyword": "native plant landscaping near me",
@@ -3731,11 +3830,20 @@
       "positionChange": null
     },
     {
+      "keyword": "native plants for clay soil",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 24,
+      "previousPosition": null,
+      "positionChange": null
+    },
+    {
       "keyword": "natural art landscaping",
       "clicks": 0,
-      "impressions": 30,
+      "impressions": 31,
       "ctr": 0,
-      "position": 10.966666666666667,
+      "position": 10.838709677419354,
       "previousPosition": null,
       "positionChange": null
     },
@@ -3794,29 +3902,20 @@
       "positionChange": null
     },
     {
-      "keyword": "nc",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 2,
-      "previousPosition": null,
-      "positionChange": null
-    },
-    {
       "keyword": "nc growing region",
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 3,
       "ctr": 0,
-      "position": 22,
+      "position": 22.333333333333332,
       "previousPosition": null,
       "positionChange": null
     },
     {
       "keyword": "nc landscape",
       "clicks": 0,
-      "impressions": 8,
+      "impressions": 9,
       "ctr": 0,
-      "position": 35.125,
+      "position": 34.333333333333336,
       "previousPosition": null,
       "positionChange": null
     },
@@ -3850,9 +3949,9 @@
     {
       "keyword": "nc landscapes",
       "clicks": 0,
-      "impressions": 10,
+      "impressions": 11,
       "ctr": 0,
-      "position": 35.9,
+      "position": 36.18181818181818,
       "previousPosition": null,
       "positionChange": null
     },
@@ -3877,9 +3976,9 @@
     {
       "keyword": "new sod installation cost",
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 5,
       "ctr": 0,
-      "position": 22,
+      "position": 18.8,
       "previousPosition": null,
       "positionChange": null
     },
@@ -3898,6 +3997,24 @@
       "impressions": 1,
       "ctr": 0,
       "position": 25,
+      "previousPosition": null,
+      "positionChange": null
+    },
+    {
+      "keyword": "north carolina",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 19,
+      "previousPosition": null,
+      "positionChange": null
+    },
+    {
+      "keyword": "north carolina growing zone",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 3,
       "previousPosition": null,
       "positionChange": null
     },
@@ -3922,11 +4039,11 @@
     {
       "keyword": "north carolina landscape",
       "clicks": 0,
-      "impressions": 8,
+      "impressions": 7,
       "ctr": 0,
-      "position": 43.625,
-      "previousPosition": null,
-      "positionChange": null
+      "position": 43,
+      "previousPosition": 48,
+      "positionChange": 5
     },
     {
       "keyword": "north carolina landscape design",
@@ -3967,11 +4084,11 @@
     {
       "keyword": "north carolina tree planting guide",
       "clicks": 0,
-      "impressions": 19,
+      "impressions": 18,
       "ctr": 0,
-      "position": 21.42105263157895,
-      "previousPosition": 18.470588235294116,
-      "positionChange": -2.9504643962848327
+      "position": 21.333333333333332,
+      "previousPosition": 19.764705882352942,
+      "positionChange": -1.5686274509803901
     },
     {
       "keyword": "north carolina usda zone",
@@ -3979,6 +4096,15 @@
       "impressions": 2,
       "ctr": 0,
       "position": 28,
+      "previousPosition": null,
+      "positionChange": null
+    },
+    {
+      "keyword": "north carolina zone for plants",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 17,
       "previousPosition": null,
       "positionChange": null
     },
@@ -4003,11 +4129,11 @@
     {
       "keyword": "north raleigh landscape design",
       "clicks": 0,
-      "impressions": 39,
+      "impressions": 37,
       "ctr": 0,
-      "position": 39.05128205128205,
-      "previousPosition": 36.627906976744185,
-      "positionChange": -2.4233750745378657
+      "position": 39.24324324324324,
+      "previousPosition": 36.577777777777776,
+      "positionChange": -2.6654654654654664
     },
     {
       "keyword": "north raleigh landscaping",
@@ -4057,29 +4183,29 @@
     {
       "keyword": "ornamental tree trimming",
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 3,
       "ctr": 0,
-      "position": 54.5,
+      "position": 61.666666666666664,
       "previousPosition": null,
       "positionChange": null
     },
     {
       "keyword": "outdoor hardscapes near me",
       "clicks": 0,
-      "impressions": 6,
+      "impressions": 5,
       "ctr": 0,
-      "position": 19,
-      "previousPosition": null,
-      "positionChange": null
+      "position": 19.4,
+      "previousPosition": 17,
+      "positionChange": -2.3999999999999986
     },
     {
       "keyword": "outdoor hardscaping",
       "clicks": 0,
-      "impressions": 34,
+      "impressions": 35,
       "ctr": 0,
-      "position": 61.8235294117647,
-      "previousPosition": null,
-      "positionChange": null
+      "position": 61.77142857142857,
+      "previousPosition": 34,
+      "positionChange": -27.771428571428572
     },
     {
       "keyword": "outdoor lighting company raleigh, nc",
@@ -4120,36 +4246,36 @@
     {
       "keyword": "outdoor lighting perspectives of raleigh",
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 1,
       "ctr": 0,
-      "position": 33.5,
-      "previousPosition": 29,
-      "positionChange": -4.5
+      "position": 39,
+      "previousPosition": 28.5,
+      "positionChange": -10.5
     },
     {
       "keyword": "outdoor lighting raleigh",
       "clicks": 0,
-      "impressions": 12,
+      "impressions": 14,
       "ctr": 0,
-      "position": 26.083333333333332,
+      "position": 26.357142857142858,
       "previousPosition": 19,
-      "positionChange": -7.083333333333332
+      "positionChange": -7.357142857142858
     },
     {
       "keyword": "outdoor lighting raleigh nc",
       "clicks": 0,
-      "impressions": 5,
+      "impressions": 6,
       "ctr": 0,
-      "position": 33.6,
+      "position": 32.33333333333333,
       "previousPosition": 18,
-      "positionChange": -15.600000000000001
+      "positionChange": -14.333333333333329
     },
     {
       "keyword": "outdoor lighting raleigh, nc",
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0,
-      "position": 26,
+      "position": 24,
       "previousPosition": null,
       "positionChange": null
     },
@@ -4192,11 +4318,11 @@
     {
       "keyword": "outdoor lights contractors whole brain escape",
       "clicks": 0,
-      "impressions": 15,
+      "impressions": 14,
       "ctr": 0,
-      "position": 32.93333333333334,
-      "previousPosition": 34.333333333333336,
-      "positionChange": 1.3999999999999986
+      "position": 32.85714285714286,
+      "previousPosition": 33.583333333333336,
+      "positionChange": 0.7261904761904745
     },
     {
       "keyword": "outdoor living lights contractors in cary, nc",
@@ -4210,9 +4336,9 @@
     {
       "keyword": "outdoor living solutions jc raulston arboretum",
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 3,
       "ctr": 0,
-      "position": 59,
+      "position": 57.666666666666664,
       "previousPosition": null,
       "positionChange": null
     },
@@ -4228,9 +4354,9 @@
     {
       "keyword": "overseeding raleigh",
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0,
-      "position": 16,
+      "position": 13,
       "previousPosition": null,
       "positionChange": null
     },
@@ -4246,11 +4372,11 @@
     {
       "keyword": "patio and hardscape contractor raleigh",
       "clicks": 0,
-      "impressions": 5,
+      "impressions": 4,
       "ctr": 0,
-      "position": 34.4,
-      "previousPosition": 37.4,
-      "positionChange": 3
+      "position": 34.5,
+      "previousPosition": 36.833333333333336,
+      "positionChange": 2.3333333333333357
     },
     {
       "keyword": "patio contractors raleigh nc",
@@ -4264,20 +4390,20 @@
     {
       "keyword": "patio hardscapes",
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 6,
       "ctr": 0,
-      "position": 24.25,
+      "position": 18.333333333333332,
       "previousPosition": 32,
-      "positionChange": 7.75
+      "positionChange": 13.666666666666668
     },
     {
       "keyword": "patios and hardscapes",
       "clicks": 0,
-      "impressions": 13,
+      "impressions": 12,
       "ctr": 0,
-      "position": 21.615384615384617,
-      "previousPosition": 26.333333333333332,
-      "positionChange": 4.717948717948715
+      "position": 20.083333333333332,
+      "previousPosition": 29.75,
+      "positionChange": 9.666666666666668
     },
     {
       "keyword": "paver patio contractor arboretum at johnston community college",
@@ -4300,9 +4426,9 @@
     {
       "keyword": "paver patio contractor jc raulston arboretum",
       "clicks": 0,
-      "impressions": 23,
+      "impressions": 24,
       "ctr": 0,
-      "position": 52.69565217391305,
+      "position": 52.333333333333336,
       "previousPosition": null,
       "positionChange": null
     },
@@ -4327,9 +4453,9 @@
     {
       "keyword": "paver patio contractor whole brain escape",
       "clicks": 0,
-      "impressions": 15,
+      "impressions": 16,
       "ctr": 0,
-      "position": 23.333333333333332,
+      "position": 23.5625,
       "previousPosition": null,
       "positionChange": null
     },
@@ -4339,15 +4465,6 @@
       "impressions": 1,
       "ctr": 0,
       "position": 13,
-      "previousPosition": null,
-      "positionChange": null
-    },
-    {
-      "keyword": "plant maintenance raleigh",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 9,
       "previousPosition": null,
       "positionChange": null
     },
@@ -4381,9 +4498,9 @@
     {
       "keyword": "plant trimming cary, nc",
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0,
-      "position": 27,
+      "position": 26,
       "previousPosition": null,
       "positionChange": null
     },
@@ -4408,11 +4525,11 @@
     {
       "keyword": "planting trees in north carolina",
       "clicks": 0,
-      "impressions": 21,
+      "impressions": 20,
       "ctr": 0,
-      "position": 30.285714285714285,
-      "previousPosition": 29.047619047619047,
-      "positionChange": -1.2380952380952372
+      "position": 30.05,
+      "previousPosition": 29.318181818181817,
+      "positionChange": -0.7318181818181841
     },
     {
       "keyword": "planting under oak trees",
@@ -4424,11 +4541,29 @@
       "positionChange": null
     },
     {
+      "keyword": "planting zones nc",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 28,
+      "previousPosition": null,
+      "positionChange": null
+    },
+    {
       "keyword": "plants that thrive in clay soil",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
       "position": 13,
+      "previousPosition": null,
+      "positionChange": null
+    },
+    {
+      "keyword": "plants under oak tree",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 27,
       "previousPosition": null,
       "positionChange": null
     },
@@ -4492,8 +4627,8 @@
       "impressions": 3,
       "ctr": 0,
       "position": 32.66666666666667,
-      "previousPosition": 49.666666666666664,
-      "positionChange": 16.999999999999993
+      "previousPosition": 43,
+      "positionChange": 10.333333333333329
     },
     {
       "keyword": "rain garden plants for shade",
@@ -4534,11 +4669,11 @@
     {
       "keyword": "raleigh grass sod",
       "clicks": 0,
-      "impressions": 8,
+      "impressions": 7,
       "ctr": 0,
-      "position": 60.125,
-      "previousPosition": 69.84615384615384,
-      "positionChange": 9.72115384615384
+      "position": 60.142857142857146,
+      "previousPosition": 69.03846153846153,
+      "positionChange": 8.895604395604387
     },
     {
       "keyword": "raleigh hardiness zone",
@@ -4561,20 +4696,20 @@
     {
       "keyword": "raleigh hardscaping",
       "clicks": 0,
-      "impressions": 57,
+      "impressions": 53,
       "ctr": 0,
-      "position": 38.56140350877193,
-      "previousPosition": 39.64705882352941,
-      "positionChange": 1.0856553147574814
+      "position": 37.9622641509434,
+      "previousPosition": 39.94642857142857,
+      "positionChange": 1.9841644204851718
     },
     {
       "keyword": "raleigh landscape",
       "clicks": 0,
-      "impressions": 43,
+      "impressions": 44,
       "ctr": 0,
-      "position": 26.837209302325583,
-      "previousPosition": 17.54794520547945,
-      "positionChange": -9.289264096846132
+      "position": 26.068181818181817,
+      "previousPosition": 17.89855072463768,
+      "positionChange": -8.169631093544137
     },
     {
       "keyword": "raleigh landscape architect",
@@ -4588,47 +4723,47 @@
     {
       "keyword": "raleigh landscape architects",
       "clicks": 0,
-      "impressions": 15,
+      "impressions": 14,
       "ctr": 0,
-      "position": 56.4,
-      "previousPosition": 59.583333333333336,
-      "positionChange": 3.183333333333337
+      "position": 56.57142857142857,
+      "previousPosition": 59.15384615384615,
+      "positionChange": 2.582417582417584
     },
     {
       "keyword": "raleigh landscape architecture",
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 4,
       "ctr": 0,
-      "position": 49,
+      "position": 41,
       "previousPosition": 46.333333333333336,
-      "positionChange": -2.6666666666666643
+      "positionChange": 5.333333333333336
     },
     {
       "keyword": "raleigh landscape companies",
       "clicks": 0,
-      "impressions": 6,
+      "impressions": 7,
       "ctr": 0,
-      "position": 50.666666666666664,
+      "position": 49,
       "previousPosition": null,
       "positionChange": null
     },
     {
       "keyword": "raleigh landscape company",
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0,
-      "position": 39,
+      "position": 40.5,
       "previousPosition": null,
       "positionChange": null
     },
     {
       "keyword": "raleigh landscape contractors",
       "clicks": 0,
-      "impressions": 11,
+      "impressions": 10,
       "ctr": 0,
-      "position": 41.36363636363637,
-      "previousPosition": null,
-      "positionChange": null
+      "position": 42.8,
+      "previousPosition": 27,
+      "positionChange": -15.799999999999997
     },
     {
       "keyword": "raleigh landscape design",
@@ -4642,38 +4777,38 @@
     {
       "keyword": "raleigh landscape designer",
       "clicks": 0,
-      "impressions": 35,
+      "impressions": 32,
       "ctr": 0,
-      "position": 46.142857142857146,
-      "previousPosition": 41.611111111111114,
-      "positionChange": -4.531746031746032
+      "position": 44.40625,
+      "previousPosition": 43.94736842105263,
+      "positionChange": -0.4588815789473699
     },
     {
       "keyword": "raleigh landscape lighting",
       "clicks": 0,
-      "impressions": 49,
+      "impressions": 48,
       "ctr": 0,
-      "position": 33.53061224489796,
-      "previousPosition": 46.851063829787236,
-      "positionChange": 13.320451584889277
+      "position": 32.4375,
+      "previousPosition": 47.204081632653065,
+      "positionChange": 14.766581632653065
     },
     {
       "keyword": "raleigh landscape lighting contractor",
       "clicks": 0,
-      "impressions": 79,
+      "impressions": 83,
       "ctr": 0,
-      "position": 24.632911392405063,
-      "previousPosition": 26.5,
-      "positionChange": 1.8670886075949369
+      "position": 24.63855421686747,
+      "previousPosition": 25.9,
+      "positionChange": 1.2614457831325296
     },
     {
       "keyword": "raleigh landscape lighting installation",
       "clicks": 0,
       "impressions": 32,
       "ctr": 0,
-      "position": 41.375,
-      "previousPosition": 55.06666666666667,
-      "positionChange": 13.69166666666667
+      "position": 41.3125,
+      "previousPosition": 54.275862068965516,
+      "positionChange": 12.963362068965516
     },
     {
       "keyword": "raleigh landscapers",
@@ -4687,38 +4822,38 @@
     {
       "keyword": "raleigh landscaping",
       "clicks": 0,
-      "impressions": 70,
+      "impressions": 71,
       "ctr": 0,
-      "position": 18.97142857142857,
+      "position": 18.929577464788732,
       "previousPosition": 25.125,
-      "positionChange": 6.1535714285714285
+      "positionChange": 6.195422535211268
     },
     {
       "keyword": "raleigh landscaping companies",
       "clicks": 0,
-      "impressions": 100,
+      "impressions": 103,
       "ctr": 0,
-      "position": 41.17,
-      "previousPosition": 36,
-      "positionChange": -5.170000000000002
+      "position": 40.95145631067961,
+      "previousPosition": 35,
+      "positionChange": -5.95145631067961
     },
     {
       "keyword": "raleigh landscaping design",
       "clicks": 0,
-      "impressions": 20,
+      "impressions": 18,
       "ctr": 0,
-      "position": 42.45,
-      "previousPosition": 33,
-      "positionChange": -9.450000000000003
+      "position": 42.111111111111114,
+      "previousPosition": 38,
+      "positionChange": -4.111111111111114
     },
     {
       "keyword": "raleigh landscaping faq",
       "clicks": 0,
       "impressions": 12,
       "ctr": 0,
-      "position": 6.333333333333333,
-      "previousPosition": 2,
-      "positionChange": -4.333333333333333
+      "position": 6.416666666666667,
+      "previousPosition": 4.5,
+      "positionChange": -1.916666666666667
     },
     {
       "keyword": "raleigh nc",
@@ -4732,9 +4867,9 @@
     {
       "keyword": "raleigh nc hardiness zone",
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 3,
       "ctr": 0,
-      "position": 4,
+      "position": 4.333333333333334,
       "previousPosition": null,
       "positionChange": null
     },
@@ -4750,29 +4885,29 @@
     {
       "keyword": "raleigh nc landscape architect",
       "clicks": 0,
-      "impressions": 31,
+      "impressions": 29,
       "ctr": 0,
-      "position": 61.354838709677416,
-      "previousPosition": 59.785714285714285,
-      "positionChange": -1.5691244239631317
+      "position": 60.93103448275862,
+      "previousPosition": 61,
+      "positionChange": 0.06896551724138078
     },
     {
       "keyword": "raleigh nc landscape architects",
       "clicks": 0,
-      "impressions": 29,
+      "impressions": 27,
       "ctr": 0,
-      "position": 62.241379310344826,
-      "previousPosition": 54.13793103448276,
-      "positionChange": -8.103448275862064
+      "position": 61.666666666666664,
+      "previousPosition": 55.766666666666666,
+      "positionChange": -5.899999999999999
     },
     {
       "keyword": "raleigh nc landscape design",
       "clicks": 0,
-      "impressions": 34,
+      "impressions": 32,
       "ctr": 0,
-      "position": 40.1764705882353,
-      "previousPosition": 26.5,
-      "positionChange": -13.676470588235297
+      "position": 39.71875,
+      "previousPosition": 27.5,
+      "positionChange": -12.21875
     },
     {
       "keyword": "raleigh nc landscapers",
@@ -4786,11 +4921,11 @@
     {
       "keyword": "raleigh nc landscaping",
       "clicks": 0,
-      "impressions": 35,
+      "impressions": 36,
       "ctr": 0,
-      "position": 23.571428571428573,
+      "position": 23.47222222222222,
       "previousPosition": 25,
-      "positionChange": 1.428571428571427
+      "positionChange": 1.5277777777777786
     },
     {
       "keyword": "raleigh nc planting zone",
@@ -4807,17 +4942,17 @@
       "impressions": 7,
       "ctr": 0,
       "position": 38,
-      "previousPosition": 56.90909090909091,
-      "positionChange": 18.909090909090907
+      "previousPosition": 57.2,
+      "positionChange": 19.200000000000003
     },
     {
       "keyword": "raleigh north carolina landscaping",
       "clicks": 0,
-      "impressions": 14,
+      "impressions": 13,
       "ctr": 0,
-      "position": 35.07142857142857,
-      "previousPosition": 74,
-      "positionChange": 38.92857142857143
+      "position": 36,
+      "previousPosition": 57,
+      "positionChange": 21
     },
     {
       "keyword": "raleigh oak trees",
@@ -4876,29 +5011,29 @@
     {
       "keyword": "raleigh sod",
       "clicks": 0,
-      "impressions": 15,
+      "impressions": 14,
       "ctr": 0,
-      "position": 49.733333333333334,
-      "previousPosition": 57.041666666666664,
-      "positionChange": 7.30833333333333
+      "position": 49.714285714285715,
+      "previousPosition": 56.041666666666664,
+      "positionChange": 6.327380952380949
     },
     {
       "keyword": "raleigh sod installation",
       "clicks": 0,
-      "impressions": 15,
+      "impressions": 14,
       "ctr": 0,
-      "position": 39.86666666666667,
-      "previousPosition": 31.318181818181817,
-      "positionChange": -8.54848484848485
+      "position": 40,
+      "previousPosition": 33,
+      "positionChange": -7
     },
     {
       "keyword": "raleigh sod prices",
       "clicks": 0,
-      "impressions": 19,
+      "impressions": 18,
       "ctr": 0,
-      "position": 5.7368421052631575,
-      "previousPosition": 8.3,
-      "positionChange": 2.563157894736843
+      "position": 5.611111111111111,
+      "previousPosition": 8.285714285714285,
+      "positionChange": 2.674603174603174
     },
     {
       "keyword": "raleigh usda zone",
@@ -4910,20 +5045,11 @@
       "positionChange": null
     },
     {
-      "keyword": "raleigh yard drainage",
-      "clicks": 0,
-      "impressions": 5,
-      "ctr": 0,
-      "position": 39.2,
-      "previousPosition": null,
-      "positionChange": null
-    },
-    {
       "keyword": "rembrandt landscapes",
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0,
-      "position": 70,
+      "position": 68.5,
       "previousPosition": null,
       "positionChange": null
     },
@@ -4957,11 +5083,11 @@
     {
       "keyword": "residential landscape architect raleigh nc",
       "clicks": 0,
-      "impressions": 30,
+      "impressions": 28,
       "ctr": 0,
-      "position": 53.733333333333334,
-      "previousPosition": 42.56,
-      "positionChange": -11.173333333333332
+      "position": 54.214285714285715,
+      "previousPosition": 43.38461538461539,
+      "positionChange": -10.829670329670328
     },
     {
       "keyword": "residential landscape design",
@@ -4975,18 +5101,18 @@
     {
       "keyword": "residential landscape design raleigh nc",
       "clicks": 0,
-      "impressions": 34,
+      "impressions": 33,
       "ctr": 0,
-      "position": 42.35294117647059,
-      "previousPosition": 30.941176470588236,
-      "positionChange": -11.411764705882351
+      "position": 42.60606060606061,
+      "previousPosition": 31.11111111111111,
+      "positionChange": -11.494949494949498
     },
     {
       "keyword": "residential landscaping raleigh nc",
       "clicks": 0,
-      "impressions": 9,
+      "impressions": 10,
       "ctr": 0,
-      "position": 46.22222222222222,
+      "position": 44.8,
       "previousPosition": null,
       "positionChange": null
     },
@@ -5041,33 +5167,24 @@
       "impressions": 7,
       "ctr": 0,
       "position": 25.857142857142858,
-      "previousPosition": 23.933333333333334,
-      "positionChange": -1.923809523809524
+      "previousPosition": 24.5,
+      "positionChange": -1.3571428571428577
     },
     {
       "keyword": "seasonal landscape cleanup",
       "clicks": 0,
-      "impressions": 48,
+      "impressions": 51,
       "ctr": 0,
-      "position": 47.5625,
-      "previousPosition": 45,
-      "positionChange": -2.5625
-    },
-    {
-      "keyword": "seasonal landscaping",
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0,
-      "position": 40,
-      "previousPosition": null,
-      "positionChange": null
+      "position": 48.490196078431374,
+      "previousPosition": 51,
+      "positionChange": 2.5098039215686256
     },
     {
       "keyword": "seasonal landscaping services raleigh nc",
       "clicks": 0,
-      "impressions": 6,
+      "impressions": 7,
       "ctr": 0,
-      "position": 30.166666666666668,
+      "position": 30,
       "previousPosition": null,
       "positionChange": null
     },
@@ -5110,9 +5227,9 @@
     {
       "keyword": "shrub pruning morrisville, nc",
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 3,
       "ctr": 0,
-      "position": 23,
+      "position": 18.333333333333332,
       "previousPosition": null,
       "positionChange": null
     },
@@ -5128,20 +5245,20 @@
     {
       "keyword": "shrub pruning raleigh, nc",
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 4,
       "ctr": 0,
-      "position": 21.333333333333332,
+      "position": 20,
       "previousPosition": 33,
-      "positionChange": 11.666666666666668
+      "positionChange": 13
     },
     {
       "keyword": "shrub pruning riverdale",
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0,
-      "position": 69,
+      "position": 68.5,
       "previousPosition": 59,
-      "positionChange": -10
+      "positionChange": -9.5
     },
     {
       "keyword": "shrub pruning service",
@@ -5155,11 +5272,11 @@
     {
       "keyword": "shrub pruning wesley chapel, north carolina",
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 1,
       "ctr": 0,
-      "position": 60.5,
-      "previousPosition": null,
-      "positionChange": null
+      "position": 51,
+      "previousPosition": 70,
+      "positionChange": 19
     },
     {
       "keyword": "shrub trimming",
@@ -5209,11 +5326,11 @@
     {
       "keyword": "sod company raleigh nc",
       "clicks": 0,
-      "impressions": 11,
+      "impressions": 10,
       "ctr": 0,
-      "position": 48.54545454545455,
-      "previousPosition": 58.03703703703704,
-      "positionChange": 9.491582491582491
+      "position": 48.5,
+      "previousPosition": 57.333333333333336,
+      "positionChange": 8.833333333333336
     },
     {
       "keyword": "sod cost",
@@ -5245,20 +5362,20 @@
     {
       "keyword": "sod in raleigh nc",
       "clicks": 0,
-      "impressions": 10,
+      "impressions": 9,
       "ctr": 0,
-      "position": 46.5,
-      "previousPosition": 53.54545454545455,
-      "positionChange": 7.045454545454547
+      "position": 46.77777777777778,
+      "previousPosition": 53.130434782608695,
+      "positionChange": 6.352657004830917
     },
     {
       "keyword": "sod installation",
       "clicks": 0,
-      "impressions": 120,
+      "impressions": 127,
       "ctr": 0,
-      "position": 19.266666666666666,
-      "previousPosition": 20.229508196721312,
-      "positionChange": 0.9628415300546465
+      "position": 18.480314960629922,
+      "previousPosition": 20.387096774193548,
+      "positionChange": 1.9067818135636259
     },
     {
       "keyword": "sod installation and lawn renovation",
@@ -5284,26 +5401,17 @@
       "impressions": 7,
       "ctr": 0,
       "position": 11.571428571428571,
-      "previousPosition": 16.615384615384613,
-      "positionChange": 5.043956043956042
-    },
-    {
-      "keyword": "sod installation in raleigh nc",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 35,
-      "previousPosition": null,
-      "positionChange": null
+      "previousPosition": 16.545454545454547,
+      "positionChange": 4.974025974025976
     },
     {
       "keyword": "sod installation near me",
       "clicks": 0,
       "impressions": 38,
       "ctr": 0,
-      "position": 16.184210526315788,
-      "previousPosition": 13.705882352941176,
-      "positionChange": -2.478328173374612
+      "position": 16.36842105263158,
+      "previousPosition": 13.636363636363637,
+      "positionChange": -2.732057416267942
     },
     {
       "keyword": "sod installation per square foot",
@@ -5317,20 +5425,20 @@
     {
       "keyword": "sod installation raleigh",
       "clicks": 0,
-      "impressions": 54,
+      "impressions": 56,
       "ctr": 0,
-      "position": 28.425925925925927,
-      "previousPosition": 27.50980392156863,
-      "positionChange": -0.9161220043572982
+      "position": 26.535714285714285,
+      "previousPosition": 27.75925925925926,
+      "positionChange": 1.2235449735449748
     },
     {
       "keyword": "sod installation raleigh nc",
       "clicks": 0,
-      "impressions": 45,
+      "impressions": 44,
       "ctr": 0,
-      "position": 33.44444444444444,
-      "previousPosition": 32.769230769230774,
-      "positionChange": -0.6752136752136693
+      "position": 33.02272727272727,
+      "previousPosition": 32.67857142857143,
+      "positionChange": -0.34415584415584277
     },
     {
       "keyword": "sod installation raleigh, nc",
@@ -5344,38 +5452,65 @@
     {
       "keyword": "sod installation service raleigh, nc",
       "clicks": 0,
-      "impressions": 6,
+      "impressions": 7,
       "ctr": 0,
-      "position": 22.666666666666668,
+      "position": 20.428571428571427,
       "previousPosition": 34,
-      "positionChange": 11.333333333333332
+      "positionChange": 13.571428571428573
     },
     {
       "keyword": "sod installer raleigh",
       "clicks": 0,
-      "impressions": 20,
+      "impressions": 19,
       "ctr": 0,
-      "position": 38.4,
-      "previousPosition": 32.7,
-      "positionChange": -5.699999999999996
+      "position": 38.10526315789474,
+      "previousPosition": 33.23809523809524,
+      "positionChange": -4.867167919799499
     },
     {
       "keyword": "sod per sq ft",
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 4,
       "ctr": 0,
-      "position": 18.5,
+      "position": 26.75,
+      "previousPosition": null,
+      "positionChange": null
+    },
+    {
+      "keyword": "sod price per square foot",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 8,
+      "previousPosition": null,
+      "positionChange": null
+    },
+    {
+      "keyword": "sod prices",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 9,
+      "previousPosition": null,
+      "positionChange": null
+    },
+    {
+      "keyword": "sod prices near me",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 9,
       "previousPosition": null,
       "positionChange": null
     },
     {
       "keyword": "sod prices raleigh nc",
       "clicks": 0,
-      "impressions": 22,
+      "impressions": 21,
       "ctr": 0,
-      "position": 8.818181818181818,
-      "previousPosition": 6.9375,
-      "positionChange": -1.8806818181818183
+      "position": 8.857142857142858,
+      "previousPosition": 7,
+      "positionChange": -1.8571428571428577
     },
     {
       "keyword": "sod raleigh",
@@ -5401,8 +5536,8 @@
       "impressions": 1,
       "ctr": 0,
       "position": 51,
-      "previousPosition": 84.125,
-      "positionChange": 33.125
+      "previousPosition": 82.85714285714286,
+      "positionChange": 31.85714285714286
     },
     {
       "keyword": "soil installation",
@@ -5414,22 +5549,13 @@
       "positionChange": null
     },
     {
-      "keyword": "southern scapes raleigh",
+      "keyword": "southern scapes raleigh nc",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
-      "position": 42,
-      "previousPosition": 48.75,
-      "positionChange": 6.75
-    },
-    {
-      "keyword": "southern scapes raleigh nc",
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0,
-      "position": 42,
-      "previousPosition": 40.857142857142854,
-      "positionChange": -1.142857142857146
+      "position": 41,
+      "previousPosition": 41.125,
+      "positionChange": 0.125
     },
     {
       "keyword": "spring cleanup and mulch",
@@ -5441,22 +5567,13 @@
       "positionChange": null
     },
     {
-      "keyword": "spring cleanup in raleigh nc",
-      "clicks": 0,
-      "impressions": 4,
-      "ctr": 0,
-      "position": 11.5,
-      "previousPosition": null,
-      "positionChange": null
-    },
-    {
       "keyword": "spring cleanup service raleigh, nc",
       "clicks": 0,
-      "impressions": 6,
+      "impressions": 7,
       "ctr": 0,
-      "position": 14.333333333333334,
+      "position": 12.571428571428571,
       "previousPosition": 23,
-      "positionChange": 8.666666666666666
+      "positionChange": 10.428571428571429
     },
     {
       "keyword": "spring cleanups cary, nc",
@@ -5479,11 +5596,11 @@
     {
       "keyword": "spring cleanups raleigh, nc",
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 5,
       "ctr": 0,
-      "position": 4.25,
+      "position": 3.8,
       "previousPosition": 11.571428571428571,
-      "positionChange": 7.321428571428571
+      "positionChange": 7.771428571428571
     },
     {
       "keyword": "spring fall clean-up",
@@ -5506,27 +5623,27 @@
     {
       "keyword": "standing water in yard chapel hill",
       "clicks": 0,
-      "impressions": 40,
+      "impressions": 42,
       "ctr": 0,
-      "position": 10.425,
+      "position": 10.380952380952381,
       "previousPosition": null,
       "positionChange": null
     },
     {
       "keyword": "standing water in yard durham",
       "clicks": 0,
-      "impressions": 26,
+      "impressions": 27,
       "ctr": 0,
-      "position": 14.23076923076923,
+      "position": 14.333333333333334,
       "previousPosition": null,
       "positionChange": null
     },
     {
       "keyword": "standing water in yard raleigh",
       "clicks": 0,
-      "impressions": 46,
+      "impressions": 48,
       "ctr": 0,
-      "position": 15.521739130434783,
+      "position": 15.145833333333334,
       "previousPosition": null,
       "positionChange": null
     },
@@ -5578,18 +5695,18 @@
     {
       "keyword": "tree and shrub planting contractor",
       "clicks": 0,
-      "impressions": 13,
+      "impressions": 15,
       "ctr": 0,
-      "position": 23.846153846153847,
+      "position": 23.8,
       "previousPosition": null,
       "positionChange": null
     },
     {
       "keyword": "tree and shrub pruning",
       "clicks": 0,
-      "impressions": 5,
+      "impressions": 6,
       "ctr": 0,
-      "position": 56.8,
+      "position": 57,
       "previousPosition": null,
       "positionChange": null
     },
@@ -5623,9 +5740,9 @@
     {
       "keyword": "tree shrub trimming",
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 3,
       "ctr": 0,
-      "position": 47.5,
+      "position": 42.666666666666664,
       "previousPosition": null,
       "positionChange": null
     },
@@ -5686,9 +5803,9 @@
     {
       "keyword": "usda zone 8a",
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0,
-      "position": 8,
+      "position": 7,
       "previousPosition": null,
       "positionChange": null
     },
@@ -5720,24 +5837,6 @@
       "positionChange": null
     },
     {
-      "keyword": "website for landscape north carolina",
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0,
-      "position": 40,
-      "previousPosition": null,
-      "positionChange": null
-    },
-    {
-      "keyword": "website for landscape raleigh",
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0,
-      "position": 35,
-      "previousPosition": 26,
-      "positionChange": -9
-    },
-    {
       "keyword": "what about trees?",
       "clicks": 0,
       "impressions": 1,
@@ -5752,6 +5851,15 @@
       "impressions": 1,
       "ctr": 0,
       "position": 2,
+      "previousPosition": null,
+      "positionChange": null
+    },
+    {
+      "keyword": "what climate zone is raleigh nc",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 13,
       "previousPosition": null,
       "positionChange": null
     },
@@ -5812,9 +5920,18 @@
     {
       "keyword": "what growing zone is raleigh nc",
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 5,
       "ctr": 0,
-      "position": 6,
+      "position": 6.6,
+      "previousPosition": null,
+      "positionChange": null
+    },
+    {
+      "keyword": "what grows in clay",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 22,
       "previousPosition": null,
       "positionChange": null
     },
@@ -5833,6 +5950,15 @@
       "impressions": 1,
       "ctr": 0,
       "position": 1,
+      "previousPosition": null,
+      "positionChange": null
+    },
+    {
+      "keyword": "what is zone 8a",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 7,
       "previousPosition": null,
       "positionChange": null
     },
@@ -5866,16 +5992,16 @@
     {
       "keyword": "what planting zone is raleigh nc",
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 7,
       "ctr": 0,
-      "position": 2.75,
+      "position": 2.7142857142857144,
       "previousPosition": null,
       "positionChange": null
     },
     {
       "keyword": "what should a sod installation quote in wake county nc include, like taking out the old lawn and adding soil? (city: raleigh, state: north carolina)",
       "clicks": 0,
-      "impressions": 6,
+      "impressions": 10,
       "ctr": 0,
       "position": 1,
       "previousPosition": null,
@@ -5887,8 +6013,8 @@
       "impressions": 28,
       "ctr": 0,
       "position": 2.392857142857143,
-      "previousPosition": 1.56,
-      "positionChange": -0.8328571428571427
+      "previousPosition": 1.5384615384615383,
+      "positionChange": -0.8543956043956045
     },
     {
       "keyword": "what should i expect to pay to replace my lawn with sod in wake county nc? (city: raleigh, state: north carolina)",
@@ -5896,8 +6022,8 @@
       "impressions": 52,
       "ctr": 0,
       "position": 2.4230769230769234,
-      "previousPosition": 3.75,
-      "positionChange": 1.3269230769230766
+      "previousPosition": 3.688888888888889,
+      "positionChange": 1.2658119658119658
     },
     {
       "keyword": "what to plant under an oak tree",
@@ -5929,18 +6055,18 @@
     {
       "keyword": "what zone is raleigh nc",
       "clicks": 0,
-      "impressions": 8,
+      "impressions": 10,
       "ctr": 0,
-      "position": 4.875,
+      "position": 5.1,
       "previousPosition": null,
       "positionChange": null
     },
     {
       "keyword": "what zone is raleigh nc for planting",
       "clicks": 0,
-      "impressions": 16,
+      "impressions": 29,
       "ctr": 0,
-      "position": 4.9375,
+      "position": 3.8620689655172415,
       "previousPosition": null,
       "positionChange": null
     },
@@ -5950,6 +6076,15 @@
       "impressions": 1,
       "ctr": 0,
       "position": 1,
+      "previousPosition": null,
+      "positionChange": null
+    },
+    {
+      "keyword": "when is the best time of year to plant shrubs",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 48.5,
       "previousPosition": null,
       "positionChange": null
     },
@@ -5999,6 +6134,15 @@
       "positionChange": null
     },
     {
+      "keyword": "when to overseed fescue in nc",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 42,
+      "previousPosition": null,
+      "positionChange": null
+    },
+    {
       "keyword": "when to overseed fescue in north carolina",
       "clicks": 0,
       "impressions": 1,
@@ -6037,11 +6181,11 @@
     {
       "keyword": "when to plant bushes in nc",
       "clicks": 0,
-      "impressions": 28,
+      "impressions": 27,
       "ctr": 0,
-      "position": 35.17857142857143,
-      "previousPosition": 43.3125,
-      "positionChange": 8.13392857142857
+      "position": 33.407407407407405,
+      "previousPosition": 42.666666666666664,
+      "positionChange": 9.25925925925926
     },
     {
       "keyword": "when to plant cherry blossom trees",
@@ -6064,38 +6208,38 @@
     {
       "keyword": "when to plant fruit trees in nc",
       "clicks": 0,
-      "impressions": 21,
+      "impressions": 20,
       "ctr": 0,
-      "position": 33.523809523809526,
-      "previousPosition": 31.217391304347824,
-      "positionChange": -2.306418219461701
+      "position": 33.15,
+      "previousPosition": 32.434782608695656,
+      "positionChange": -0.7152173913043427
     },
     {
       "keyword": "when to plant shrubs in nc",
       "clicks": 0,
-      "impressions": 31,
+      "impressions": 29,
       "ctr": 0,
-      "position": 25.806451612903224,
-      "previousPosition": 41.205128205128204,
-      "positionChange": 15.39867659222498
+      "position": 25.96551724137931,
+      "previousPosition": 39.7,
+      "positionChange": 13.734482758620693
     },
     {
       "keyword": "when to plant trees in nc",
       "clicks": 0,
-      "impressions": 37,
+      "impressions": 36,
       "ctr": 0,
-      "position": 13.675675675675675,
-      "previousPosition": 9.7,
-      "positionChange": -3.975675675675676
+      "position": 13.63888888888889,
+      "previousPosition": 10.285714285714286,
+      "positionChange": -3.353174603174603
     },
     {
       "keyword": "when to prune shrubs in nc",
       "clicks": 0,
-      "impressions": 15,
+      "impressions": 16,
       "ctr": 0,
-      "position": 16.6,
+      "position": 16.3125,
       "previousPosition": 16.75,
-      "positionChange": 0.14999999999999858
+      "positionChange": 0.4375
     },
     {
       "keyword": "when to trim bushes in nc",
@@ -6103,8 +6247,8 @@
       "impressions": 11,
       "ctr": 0,
       "position": 15.909090909090908,
-      "previousPosition": 9.571428571428571,
-      "positionChange": -6.337662337662337
+      "previousPosition": 9.333333333333334,
+      "positionChange": -6.575757575757574
     },
     {
       "keyword": "when to trim evergreen bushes",
@@ -6118,11 +6262,11 @@
     {
       "keyword": "when to trim shrubs in nc",
       "clicks": 0,
-      "impressions": 18,
+      "impressions": 20,
       "ctr": 0,
-      "position": 18.444444444444443,
+      "position": 17.65,
       "previousPosition": 15.375,
-      "positionChange": -3.069444444444443
+      "positionChange": -2.2749999999999986
     },
     {
       "keyword": "when to trim trees in north carolina",
@@ -6145,9 +6289,9 @@
     {
       "keyword": "which sod installers in wake county nc can give me an estimate for replacing my lawn? (city: raleigh, state: north carolina)",
       "clicks": 0,
-      "impressions": 5,
+      "impressions": 7,
       "ctr": 0,
-      "position": 2.6,
+      "position": 3.2857142857142856,
       "previousPosition": null,
       "positionChange": null
     },
@@ -6190,29 +6334,38 @@
     {
       "keyword": "yard clean up",
       "clicks": 0,
-      "impressions": 10,
+      "impressions": 11,
       "ctr": 0,
-      "position": 17.3,
+      "position": 17.272727272727273,
       "previousPosition": null,
       "positionChange": null
     },
     {
       "keyword": "yard clean up raleigh",
       "clicks": 0,
-      "impressions": 7,
+      "impressions": 8,
       "ctr": 0,
-      "position": 46.285714285714285,
-      "previousPosition": 24.88888888888889,
-      "positionChange": -21.396825396825395
+      "position": 46.375,
+      "previousPosition": 24.764705882352942,
+      "positionChange": -21.610294117647058
     },
     {
       "keyword": "yard clean up raleigh nc",
       "clicks": 0,
-      "impressions": 58,
+      "impressions": 57,
       "ctr": 0,
-      "position": 39.03448275862069,
-      "previousPosition": 39.377049180327866,
-      "positionChange": 0.34256642170717555
+      "position": 38.75438596491228,
+      "previousPosition": 39.52459016393443,
+      "positionChange": 0.770204199022146
+    },
+    {
+      "keyword": "yard cleanup",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 18,
+      "previousPosition": 12,
+      "positionChange": -6
     },
     {
       "keyword": "yard cleanup raleigh nc",
@@ -6244,9 +6397,9 @@
     {
       "keyword": "yard drainage raleigh",
       "clicks": 0,
-      "impressions": 8,
+      "impressions": 9,
       "ctr": 0,
-      "position": 33.5,
+      "position": 32.888888888888886,
       "previousPosition": null,
       "positionChange": null
     },
